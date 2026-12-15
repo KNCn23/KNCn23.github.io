@@ -9,7 +9,7 @@ const I18N = {
 
     "hero.hello": "Hi, my name is",
     "hero.title": "Turning ideas into <em>working software.</em>",
-    "hero.desc": "Final-year Computer Engineering student at Başkent University with internship experience in the Turkish defense industry. I build personal projects in edge-AI optimization, embedded software and systems programming — primarily in C, C++ and Python.",
+    "hero.desc": "Final-year Computer Engineering student at Başkent University with internship experience in the Turkish defense industry. I build personal projects in edge-AI optimization, embedded software and systems programming — primarily in C, C++ and Python. Since July 2026 I also work as a freelance web developer.",
     "hero.tag2": "Embedded Systems",
     "hero.tag3": "Systems Programming",
     "hero.tag4": "Optimization",
@@ -49,6 +49,10 @@ const I18N = {
 
     "exp.title": "Experience",
     "exp.intern": "— Intern", "exp.intern2": "— Intern", "exp.intern3": "— Intern", "exp.intern4": "— Intern",
+    "exp.f1name": "Freelance <span class=\"t-role\">— Web Developer</span>",
+    "exp.f1date": "Jul 2026 – present · Remote",
+    "exp.f1sub": "Self-employed · Web development",
+    "exp.f1desc": "Building websites and web applications for clients. Built and shipped maxytrip.com from scratch with Görkem Varna: a four-language tour, activity and car-rental platform with a multi-tour cart, coupon and pricing rules, QR-coded e-tickets, an admin panel and a CRM, covered by 553 unit and 97 end-to-end tests.",
     "exp.b1date": "Jan – Feb 2025 · Ankara",
     "exp.b1sub": "Defence & Aerospace Technologies",
     "exp.b1desc": "Researched and developed optimization techniques for edge AI within classical CNN algorithms. Focused on performance and efficiency improvements for edge-level inference in defense and aerospace applications.",
@@ -116,7 +120,7 @@ const I18N = {
 
     "hero.hello": "Merhaba, ben",
     "hero.title": "Fikirleri <em>çalışan yazılıma</em> dönüştürüyorum.",
-    "hero.desc": "Başkent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim; Türk savunma sanayisinde staj deneyimim var. Edge AI optimizasyonu, gömülü yazılım ve sistem programlama alanlarında ağırlıklı olarak C, C++ ve Python ile kişisel projeler geliştiriyorum.",
+    "hero.desc": "Başkent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim; Türk savunma sanayisinde staj deneyimim var. Edge AI optimizasyonu, gömülü yazılım ve sistem programlama alanlarında ağırlıklı olarak C, C++ ve Python ile kişisel projeler geliştiriyorum. Temmuz 2026'dan beri serbest (freelance) web geliştirici olarak da çalışıyorum.",
     "hero.tag2": "Gömülü Sistemler",
     "hero.tag3": "Sistem Programlama",
     "hero.tag4": "Optimizasyon",
@@ -156,6 +160,10 @@ const I18N = {
 
     "exp.title": "Deneyim",
     "exp.intern": "— Stajyer", "exp.intern2": "— Stajyer", "exp.intern3": "— Stajyer", "exp.intern4": "— Stajyer",
+    "exp.f1name": "Serbest Çalışan <span class=\"t-role\">— Web Geliştirici</span>",
+    "exp.f1date": "Tem 2026 – günümüz · Uzaktan",
+    "exp.f1sub": "Freelance · Web geliştirme",
+    "exp.f1desc": "Müşteriler için web siteleri ve web uygulamaları geliştiriyorum. Görkem Varna ile maxytrip.com'u sıfırdan geliştirip yayına aldık: çok turlu sepet, kupon ve fiyat kuralları, QR kodlu e-bilet, yönetim paneli ve CRM içeren dört dilli tur, aktivite ve araç kiralama platformu; 553 birim ve 97 uçtan uca testle korunuyor.",
     "exp.b1date": "Oca – Şub 2025 · Ankara",
     "exp.b1sub": "Savunma ve Havacılık Teknolojileri",
     "exp.b1desc": "Klasik CNN algoritmalarında edge AI için optimizasyon teknikleri araştırdım ve geliştirdim. Savunma ve havacılık uygulamalarında uç nokta çıkarımı (edge inference) için performans ve verimlilik iyileştirmelerine odaklandım.",
