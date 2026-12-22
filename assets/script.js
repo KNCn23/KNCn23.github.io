@@ -325,6 +325,57 @@ const ART = {
     </g>
   </svg>`,
 
+  btree: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
+    <g fill="none" stroke="var(--border)">
+      <path d="M147 32C147 52 60 46 60 66"/><path d="M185 32C185 52 160 46 160 66"/><path d="M223 32C223 52 260 46 260 66"/>
+    </g>
+    <path d="M261 32C261 52 360 46 360 66" fill="none" stroke="var(--accent)"/>
+    <g class="stage" style="--d:0s">
+      <rect class="stage-box" x="128" y="8" width="164" height="24" fill="var(--paper-2)" stroke="var(--ink)"/>
+      <text x="147" y="24" font-size="10" fill="var(--ink)" text-anchor="middle">27</text>
+      <text x="185" y="24" font-size="10" fill="var(--ink)" text-anchor="middle">51</text>
+      <text x="223" y="24" font-size="10" fill="var(--ink)" text-anchor="middle">78</text>
+    </g>
+    <g class="stage" style="--d:0.4s">
+      <rect class="stage-box" x="18" y="66" width="84" height="46" fill="var(--paper-2)" stroke="var(--ink)"/>
+      <text x="34" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">3</text>
+      <text x="60" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">15</text>
+      <text x="86" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">27</text>
+    </g>
+    <g class="stage" style="--d:0.4s">
+      <rect class="stage-box" x="118" y="66" width="84" height="46" fill="var(--paper-2)" stroke="var(--ink)"/>
+      <text x="134" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">30</text>
+      <text x="160" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">42</text>
+      <text x="186" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">51</text>
+    </g>
+    <g class="stage" style="--d:0.4s">
+      <rect class="stage-box" x="218" y="66" width="84" height="46" fill="var(--paper-2)" stroke="var(--ink)"/>
+      <text x="234" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">54</text>
+      <text x="260" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">66</text>
+      <text x="286" y="93" font-size="10" fill="var(--ink)" text-anchor="middle">78</text>
+    </g>
+    <g class="stage" style="--d:0.8s">
+      <rect class="stage-box" x="318" y="66" width="84" height="46" fill="var(--accent-soft)" stroke="var(--accent)"/>
+      <text x="334" y="93" font-size="10" fill="var(--accent)" text-anchor="middle">81</text>
+      <text x="360" y="93" font-size="10" fill="var(--accent)" text-anchor="middle">90</text>
+      <text x="386" y="93" font-size="10" fill="var(--accent)" text-anchor="middle">96</text>
+    </g>
+    <text x="430" y="64" font-size="12" fill="var(--text-dim)">→</text>
+    <g class="stage" style="--d:1.4s">
+      <rect class="stage-box" x="462" y="40" width="104" height="38" fill="var(--accent-soft)" stroke="var(--accent)"/>
+      <text x="514" y="57" font-size="11" fill="var(--accent)" text-anchor="middle">log + fsync</text>
+      <text x="514" y="70" font-size="8" fill="var(--text-dim)" text-anchor="middle">write-ahead</text>
+    </g>
+    <text x="582" y="64" font-size="12" fill="var(--text-dim)">→</text>
+    <g class="stage" style="--d:2s">
+      <rect class="stage-box" x="612" y="40" width="88" height="38" fill="var(--paper-2)" stroke="var(--ink)"/>
+      <text x="656" y="57" font-size="11" fill="var(--ink)" text-anchor="middle">data file</text>
+      <text x="656" y="70" font-size="8" fill="var(--text-dim)" text-anchor="middle">4 KiB pages</text>
+    </g>
+    <text x="722" y="57" font-size="9" fill="var(--accent)">power cut</text>
+    <text x="722" y="70" font-size="9" fill="var(--accent)">0 rows lost</text>
+  </svg>`,
+
   kws: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <polyline points="18,48 26,36 33,60 40,28 47,66 54,38 61,56 68,44 75,52 82,34 89,60 96,46 103,50 110,48"
       fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".85"/>
@@ -453,6 +504,20 @@ const FEATURED = [
     },
     en: "A tour, activity and car-rental platform that Görkem Varna and I built from scratch and shipped to production. Framework-free vanilla JS: a four-language UI, a multi-tour cart, a coupon and pricing-rule engine, a payment abstraction, QR-coded PDF e-tickets, an admin panel with roles and an audit log, a CRM and live EUR/TRY rates. It runs on Supabase and Cloudflare Workers and installs as an offline-capable PWA.",
     tr: "Görkem Varna ile birlikte sıfırdan geliştirip yayına aldığımız tur, aktivite ve araç kiralama platformu. Framework'süz vanilla JS: dört dilli arayüz, çok turlu sepet, kupon ve fiyat kuralı motoru, ödeme soyutlaması, QR kodlu PDF e-bilet, rol ve denetim kaydı olan yönetim paneli, CRM ve canlı EUR/TRY kuru. Supabase ve Cloudflare Workers üzerinde çalışıyor; PWA olarak çevrimdışı da açılıyor."
+  },
+  {
+    repo: "mini-db", art: ART.btree, cat: "systems", lang: "C", langColor: "#555555",
+    wide: true,
+    tags: ["B+tree", "Write-ahead log", "SQL", "WebAssembly"],
+    demo: "https://kncn23.github.io/mini-db/",
+    spec: {
+      en: [["Code", "~2,600 lines of C11"], ["Dependencies", "none"], ["SQLite comparison", "18,000 statements"],
+           ["Crash test", "1,000 databases"], ["In the browser", "55 KB WebAssembly"]],
+      tr: [["Kod", "~2.600 satır C11"], ["Bağımlılık", "yok"], ["SQLite karşılaştırması", "18.000 komut"],
+           ["Kesinti testi", "1.000 veritabanı"], ["Tarayıcıda", "55 KB WebAssembly"]]
+    },
+    en: "A SQL database written from scratch: a disk-backed B+tree, transactions, and a write-ahead log that recovers after a crash. Every change is tested against SQLite and on a simulated disk that loses power at random moments. The live demo runs the same C code in your browser: insert rows, watch the tree split and merge, then cut the power.",
+    tr: "Sıfırdan yazılmış bir SQL veritabanı: disk üzerinde B+tree, transaction'lar ve çökmeden sonra veriyi kurtaran bir ön yazma günlüğü (WAL). Her değişiklik SQLite ile karşılaştırılarak ve rastgele anlarda elektriği kesilen sahte bir diskte test ediliyor. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: satır ekle, ağacın bölünüp birleşmesini izle, sonra elektriği kes."
   },
   {
     repo: "neo-swarm", icon: "☄️", art: ART.swarm, cat: "web", lang: "JavaScript", langColor: "#f1e05a",
