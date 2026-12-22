@@ -268,6 +268,19 @@ const ART = {
     </g>
   </svg>`,
 
+  rtosnet: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g font-family="monospace" font-size="9" text-anchor="middle">
+      <g class="stage" style="--d:1.65s">
+        <rect class="stage-box" x="20" y="4" width="104" height="16" fill="var(--paper-2)" stroke="var(--ink)"/><text x="72" y="15" fill="var(--ink)">net task</text>
+        <rect class="stage-box" x="148" y="4" width="104" height="16" fill="var(--paper-2)" stroke="var(--ink)"/><text x="200" y="15" fill="var(--ink)">echo :7</text>
+        <rect class="stage-box" x="276" y="4" width="104" height="16" fill="var(--paper-2)" stroke="var(--ink)"/><text x="328" y="15" fill="var(--ink)">ping</text>
+      </g>
+      <g class="stage" style="--d:1.1s"><rect class="stage-box" x="20" y="27" width="360" height="16" fill="var(--paper-2)" stroke="var(--ink)"/><text x="200" y="38" fill="var(--ink)">netif · ARP · IPv4 · ICMP · TCP</text></g>
+      <g class="stage" style="--d:.55s"><rect class="stage-box" x="20" y="50" width="360" height="16" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="200" y="61" fill="var(--accent)">virtio-net · polled MMIO driver</text></g>
+      <g class="stage" style="--d:0s"><rect class="stage-box" x="20" y="73" width="360" height="16" fill="var(--paper-2)" stroke="var(--ink)"/><text x="200" y="84" fill="var(--ink)">mini-rtos · tasks · scheduler · semaphores</text></g>
+    </g>
+  </svg>`,
+
   rtos: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <g font-family="monospace" font-size="9" fill="var(--text-dim)">
       <text x="12" y="24">T0</text><text x="12" y="52">T1</text><text x="12" y="80">T2</text>
@@ -552,6 +565,12 @@ const FEATURED = [
     tr: "AArch64 için kooperatif + preemptif RTOS — round-robin ve öncelikli zamanlama, bağlam değiştirme ve semaforlar; QEMU virt üzerinde çalışıyor."
   },
   {
+    repo: "rtos-net", art: ART.rtosnet, cat: "systems", lang: "C", langColor: "#555555",
+    tags: ["AArch64", "virtio-net", "TCP/IP", "QEMU"],
+    en: "Joins mini-rtos and mini-tcp-stack into one bootable AArch64 image: a new polled virtio-net driver and a socket layer let RTOS tasks talk to the network on QEMU virt. No libc, no lwIP. ICMP ping to the gateway works end to end; the TCP echo server is still being debugged.",
+    tr: "mini-rtos ile mini-tcp-stack'i tek bir önyüklenebilir AArch64 imajında birleştiriyor: yeni yazılan polled virtio-net sürücüsü ve soket katmanı sayesinde RTOS görevleri QEMU virt üzerinde ağa çıkıyor. libc yok, lwIP yok. Ağ geçidine ICMP ping uçtan uca çalışıyor; TCP echo sunucusunda hata ayıklama sürüyor."
+  },
+  {
     repo: "tinyml-keyword-spotting", icon: "🎙️", art: ART.kws, cat: "ai", lang: "C", langColor: "#555555",
     tags: ["TinyML", "INT8", "DSP"],
     en: "End-to-end TinyML keyword spotting — log-mel features, a NumPy MLP, INT8 quantization and a pure-C inference engine that matches the Python model exactly.",
@@ -565,6 +584,7 @@ const FEATURED = [
   },
   {
     repo: "OptiSchedule", icon: "📅", art: ART.sched, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
+    private: true,
     tags: ["CP-SAT", "OR-Tools", "PostgreSQL"],
     en: "Constraint-programming based university course scheduler using Google OR-Tools CP-SAT, with PostgreSQL persistence and Excel export.",
     tr: "Google OR-Tools CP-SAT kullanan, kısıt programlama tabanlı üniversite ders programı oluşturucu; PostgreSQL ve Excel dışa aktarımı ile."
@@ -588,6 +608,11 @@ const PROJECTS = [
     repo: "cshell", cat: "systems", lang: "C", langColor: "#555555",
     en: "A Unix shell written in C — pipes, I/O redirection, background jobs and built-in commands.",
     tr: "C ile yazılmış bir Unix kabuğu — pipe'lar, G/Ç yönlendirme, arka plan işleri ve yerleşik komutlar."
+  },
+  {
+    repo: "cay-lang", cat: "systems", lang: "C", langColor: "#555555",
+    en: "A small programming language in ~1,300 lines of C11 — lexer, Pratt parser, single-pass bytecode compiler and a stack VM with call frames, REPL and disassembler.",
+    tr: "~1.300 satır C11 ile küçük bir programlama dili — lexer, Pratt ayrıştırıcı, tek geçişli bytecode derleyici ve çağrı çerçeveli yığın tabanlı sanal makine; REPL ve disassembler ile."
   },
   {
     repo: "packet-analyzer", cat: "systems", lang: "C", langColor: "#555555",
@@ -630,6 +655,11 @@ const PROJECTS = [
     tr: "Spring Boot 3 JWT kimlik doğrulama API'si — BCrypt, access + refresh token'lar, rol tabanlı erişim kontrolü."
   },
   {
+    repo: "swgoh-planner", cat: "web", lang: "TypeScript", langColor: "#3178c6",
+    en: "Star Wars: Galaxy of Heroes planner — loads a live roster by ally code through a self-hosted swgoh-comlink, with meta tiers, zeta/omicron detection and a farming plan. Next.js on Vercel, EN/TR.",
+    tr: "Star Wars: Galaxy of Heroes planlayıcısı — müttefik koduyla canlı kadroyu kendi barındırdığım swgoh-comlink üzerinden çeker; meta seviyeleri, zeta/omicron tespiti ve farm planı. Vercel'de Next.js, EN/TR."
+  },
+  {
     repo: "vehicle-routing-solver", cat: "opt", lang: "Python", langColor: "#3572A5",
     en: "Capacitated VRP / VRPTW solver built on Google OR-Tools — capacity, time windows, haversine maps and route plots.",
     tr: "Google OR-Tools üzerine kurulu kapasiteli ARP / VRPTW çözücüsü — kapasite, zaman pencereleri, haversine haritalar ve rota grafikleri."
@@ -648,6 +678,11 @@ const PROJECTS = [
     repo: "Network-Project", cat: "web", lang: "Python", langColor: "#3572A5",
     en: "Real-time multi-user chat app with Flask and WebSocket (SocketIO).",
     tr: "Flask ve WebSocket (SocketIO) ile gerçek zamanlı çok kullanıcılı sohbet uygulaması."
+  },
+  {
+    repo: "mayin-tarlasi", cat: "game", lang: "HTML", langColor: "#e34c26",
+    en: "Single-file Minesweeper with a no-guess mode: every board is proven solvable by logic, and hints come from a real inference engine. Chording, keyboard play and per-difficulty records.",
+    tr: "Tek dosyalık mayın tarlası, tahminsiz modla: her tahtanın mantıkla çözülebildiği doğrulanıyor, ipuçları gerçek bir çıkarım motorundan geliyor. Akor, klavye ile oynanış ve zorluk başına rekorlar."
   },
   {
     repo: "SaveTheKing-PyGame-2D", cat: "game", lang: "Python", langColor: "#3572A5",
