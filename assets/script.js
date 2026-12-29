@@ -376,6 +376,22 @@ const ART = {
     <text x="722" y="70" font-size="9" fill="var(--accent)">0 rows lost</text>
   </svg>`,
 
+  whatif: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
+    <g>
+      <rect x="18" y="6" width="130" height="6" fill="var(--paper-2)" stroke="var(--border)"/>
+      <rect x="151" y="6" width="196" height="6" fill="var(--paper-2)" stroke="var(--border)"/>
+      <rect x="350" y="6" width="205" height="6" fill="var(--paper-2)" stroke="var(--border)"/>
+      <g class="stage" style="--d:0s"><rect class="stage-box" x="18" y="17" width="130" height="15" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="83" y="28" font-size="9" fill="var(--accent)" text-anchor="middle">S</text></g>
+      <g class="stage" style="--d:0.6s"><rect class="stage-box" x="151" y="17" width="177" height="15" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="239" y="28" font-size="9" fill="var(--accent)" text-anchor="middle">H</text></g>
+      <g class="stage" style="--d:1.2s"><rect class="stage-box" x="331" y="17" width="224" height="15" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="443" y="28" font-size="9" fill="var(--accent)" text-anchor="middle">H</text></g>
+    </g>
+    <polyline points="27,76 37,71 46,66 56,61 65,59 75,56 84,55 94,54 103,53 113,50 122,49 132,47 141,44 151,49 160,106 170,101 179,94 189,89 198,84 207,79 217,75 226,71 236,67 245,63 255,60 264,57 274,54 283,53 293,51 302,50 312,49 321,49 331,48 340,48 350,56 359,112 369,109 378,105 387,100 397,96 406,92 416,89 425,85 435,81 444,78 454,75 463,73 473,71 482,70 492,69 501,69 511,68 520,68 530,68 539,69 549,69 558,70" fill="none" stroke="var(--text-dim)" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <polyline points="321,49 331,55 340,112 350,107 359,101 369,98 378,94 387,89 397,84 406,81 416,79 425,76 435,72 444,70 454,68 463,66 473,65 482,65 492,65 501,66 511,66 520,66 530,67 539,69 549,70 558,72" fill="none" stroke="var(--accent)" stroke-width="2"/>
+    <text x="582" y="28" font-size="9" fill="var(--text-dim)">SAI, stop 2: lap 35 → 33</text>
+    <text x="582" y="72" font-size="26" fill="var(--ink)">P3 → <tspan fill="var(--accent)">P2?</tspan></text>
+    <text x="582" y="94" font-size="10" fill="var(--accent)">53% chance</text>
+  </svg>`,
+
   kws: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <polyline points="18,48 26,36 33,60 40,28 47,66 54,38 61,56 68,44 75,52 82,34 89,60 96,46 103,50 110,48"
       fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".85"/>
@@ -518,6 +534,20 @@ const FEATURED = [
     },
     en: "A SQL database written from scratch: a disk-backed B+tree, transactions, and a write-ahead log that recovers after a crash. Every change is tested against SQLite and on a simulated disk that loses power at random moments. The live demo runs the same C code in your browser: insert rows, watch the tree split and merge, then cut the power.",
     tr: "Sıfırdan yazılmış bir SQL veritabanı: disk üzerinde B+tree, transaction'lar ve çökmeden sonra veriyi kurtaran bir ön yazma günlüğü (WAL). Her değişiklik SQLite ile karşılaştırılarak ve rastgele anlarda elektriği kesilen sahte bir diskte test ediliyor. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: satır ekle, ağacın bölünüp birleşmesini izle, sonra elektriği kes."
+  },
+  {
+    repo: "f1-race-simulator", art: ART.whatif, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
+    wide: true,
+    tags: ["Monte Carlo", "Strategy", "OpenF1", "Real lap times"],
+    demo: "https://kncn23.github.io/f1-race-simulator/",
+    spec: {
+      en: [["Race", "Bahrain 2024"], ["Data", "20 drivers · 1,129 laps"], ["Real stops replayed", "exact, 20 of 20"],
+           ["Mean error", "2.9 s (in simulation)"], ["Dependencies", "none"]],
+      tr: [["Yarış", "Bahreyn 2024"], ["Veri", "20 sürücü · 1.129 tur"], ["Gerçek pitlerle tekrar", "birebir, 20/20"],
+           ["Ortalama hata", "2,9 s (simülasyonda)"], ["Bağımlılık", "yok"]]
+    },
+    en: "What if they had pitted two laps earlier? Replays the real 2024 Bahrain Grand Prix with one driver's stops changed and estimates the time and finishing place it would have brought, traffic included. Tyre wear and fuel are fitted on the 2023 race. In the live demo you drag a pit stop and see the odds change.",
+    tr: "İki tur erken pite girselerdi ne olurdu? Gerçek 2024 Bahreyn Grand Prix'sini bir sürücünün pitlerini değiştirerek yeniden oynatır; kazanacağı ya da kaybedeceği süreyi ve sırayı trafiği de hesaba katarak tahmin eder. Lastik aşınması ve yakıt etkisi 2023 yarışından hesaplandı. Canlı demoda pit stopu sürükleyip ihtimallerin değişmesini izleyebilirsin."
   },
   {
     repo: "neo-swarm", icon: "☄️", art: ART.swarm, cat: "web", lang: "JavaScript", langColor: "#f1e05a",
