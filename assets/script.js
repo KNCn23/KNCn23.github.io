@@ -87,10 +87,10 @@ const I18N = {
     "exp.m1desc": "Developed CFAR (constant false alarm rate) radar applications: a system that takes raw radar data from MATLAB and finds the anomalies in it, written in C++.",
     "exp.k1date": "Jul – Aug 2023 · Ankara",
     "exp.k1sub": "Software Development",
-    "exp.k1desc": "Software development with a focus on code quality, optimization and team collaboration. Participated in code reviews and project delivery.",
+    "exp.k1desc": "Built a movie recommendation system in Python on the public Netflix titles dataset, using content similarity. Took part in code reviews. I later rebuilt the project as CineMatch, which runs live in the browser.",
     "exp.n1date": "Jul – Aug 2023",
-    "exp.n1sub": "Software Development",
-    "exp.n1desc": "Software development and design; testing, debugging and project documentation.",
+    "exp.n1sub": "Web Development",
+    "exp.n1desc": "Developed websites: design, implementation, testing, debugging and documentation.",
     "exp.eduname": "Başkent University",
     "exp.edudate": "Sept 2019 – Jan 2027 · Ankara",
     "exp.edusub": "B.Sc. Computer Engineering",
@@ -224,10 +224,10 @@ const I18N = {
     "exp.m1desc": "CFAR (sabit yanlış alarm oranı) radar uygulamaları geliştirdim: ham radar verisini MATLAB'den alıp içindeki anomalileri bulan, C++ ile yazdığım bir sistem.",
     "exp.k1date": "Tem – Ağu 2023 · Ankara",
     "exp.k1sub": "Yazılım Geliştirme",
-    "exp.k1desc": "Kod kalitesi, optimizasyon ve ekip çalışmasına odaklı yazılım geliştirme. Kod incelemelerine ve proje teslimine katıldım.",
+    "exp.k1desc": "Herkese açık Netflix katalog verisiyle, içerik benzerliğine dayanan bir film öneri sistemi kurdum (Python). Kod incelemelerine katıldım. Projeyi sonradan CineMatch adıyla yeniledim; tarayıcıda canlı çalışıyor.",
     "exp.n1date": "Tem – Ağu 2023",
-    "exp.n1sub": "Yazılım Geliştirme",
-    "exp.n1desc": "Yazılım geliştirme ve tasarım; test, hata ayıklama ve proje dokümantasyonu.",
+    "exp.n1sub": "Web Geliştirme",
+    "exp.n1desc": "Web siteleri geliştirdim: tasarım, kodlama, test, hata ayıklama ve dokümantasyon.",
     "exp.eduname": "Başkent Üniversitesi",
     "exp.edudate": "Eyl 2019 – Oca 2027 · Ankara",
     "exp.edusub": "Bilgisayar Mühendisliği (Lisans)",
@@ -836,7 +836,7 @@ document.getElementById("featured-grid").addEventListener("click", async e => {
   button.disabled = true;
   button.textContent = t("live.loading");
   try {
-    live = await (await import("./live.js?v=20261231c")).start();
+    live = await (await import("./live.js?v=20261231d")).start();
     mountLive();
   } catch {
     button.textContent = t("live.fail");
