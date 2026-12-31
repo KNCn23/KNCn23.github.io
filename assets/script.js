@@ -27,10 +27,10 @@ const I18N = {
     "spec.k4": "Status",
     "spec.v4": "Open to internships",
 
-    "metric.repos": "Public repos",
-    "metric.intern": "Internships",
-    "metric.model": "Smallest CNN model",
-    "metric.deps": "Runtime dependencies",
+    "metric.riscv": "Official RISC-V tests passed; the other two need hardware it leaves out",
+    "metric.db": "Databases put through random power cuts, no committed row lost",
+    "metric.cnn": "Neural network that reads handwritten digits, 97.9% right; it was 21 KB before INT8",
+    "metric.maxy": "Unit tests, plus 97 end-to-end, behind a site in production",
 
     "statement": "I write the software that sits <em>closest to the metal</em> — where every byte, every cycle and every millisecond has to be accounted for.",
     "about.title": "About Me",
@@ -138,10 +138,10 @@ const I18N = {
     "spec.k4": "Durum",
     "spec.v4": "Staja açık",
 
-    "metric.repos": "Açık repo",
-    "metric.intern": "Staj",
-    "metric.model": "En küçük CNN modeli",
-    "metric.deps": "Çalışma zamanı bağımlılığı",
+    "metric.riscv": "Resmî RISC-V testi geçti; kalan ikisi bu makinede olmayan donanımı deniyor",
+    "metric.db": "Veritabanında rastgele elektrik kesintisi denendi, kaydedilmiş tek satır kaybolmadı",
+    "metric.cnn": "El yazısı rakamları %97,9 doğrulukla okuyan sinir ağı; INT8'den önce 21 KB'tı",
+    "metric.maxy": "Birim testi, ayrıca 97 uçtan uca test; yayındaki bir ürünün arkasında",
 
     "statement": "Her baytın, her döngünün ve her milisaniyenin hesabının verildiği yerde, <em>donanıma en yakın</em> yazılımı yazıyorum.",
     "about.title": "Hakkımda",
@@ -625,7 +625,7 @@ const FEATURED = [
     tr: "AES-128 yan kanal saldırı simülatörü — sentetik güç izleri üretir ve Korelasyon Güç Analizi (CPA) ile anahtarı geri kazanır."
   },
   {
-    repo: "OptiSchedule", icon: "📅", art: ART.sched, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
+    repo: "OptiSchedule", private: true, icon: "📅", art: ART.sched, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
     tags: ["CP-SAT", "OR-Tools", "PostgreSQL"],
     en: "Constraint-programming based university course scheduler using Google OR-Tools CP-SAT, with PostgreSQL persistence and Excel export.",
     tr: "Google OR-Tools CP-SAT kullanan, kısıt programlama tabanlı üniversite ders programı oluşturucu; PostgreSQL ve Excel dışa aktarımı ile."
@@ -732,10 +732,11 @@ function t(key) {
 function renderFeatured() {
   const grid = document.getElementById("featured-grid");
   grid.innerHTML = FEATURED.map((p, i) => {
-    const home = p.site || `${GH}${p.repo}`;
+    const home = p.site || (p.private ? "" : `${GH}${p.repo}`);
+    const name = p.title || p.repo;
     const spec = p.spec && (p.spec[currentLang] || p.spec.en);
     return `
-    <article class="f-card${p.wide ? " f-card-wide" : ""}" style="--i:${i}">
+    <article id="prj-${p.repo}" class="f-card${p.wide ? " f-card-wide" : ""}" style="--i:${i}">
       ${p.art ? `<div class="f-art">${p.art}</div>` : ""}
       <div class="f-top">
         <span class="f-index">PRJ-${String(i + 1).padStart(2, "0")}${p.site ? ` <span class="f-status">${t("proj.prod")}</span>` : ""}</span>
@@ -748,7 +749,7 @@ function renderFeatured() {
       </div>
       <div class="f-body">
         <div class="f-main">
-          <h3><a href="${home}" target="_blank" rel="noopener">${p.title || p.repo}</a></h3>
+          <h3>${home ? `<a href="${home}" target="_blank" rel="noopener">${name}</a>` : name}</h3>
           ${p.credit ? `<p class="f-credit">${t("proj.with")} <a href="https://github.com/${p.credit.user}" target="_blank" rel="noopener"><b>${p.credit.name}</b> · @${p.credit.user} ↗</a></p>` : ""}
           <p class="f-desc">${p[currentLang] || p.en}</p>
           <div class="f-meta">
@@ -880,7 +881,7 @@ function fetchStars() {
       ghRepos = repos;
       starMap = {};
       repos.forEach(r => { if (r.stargazers_count > 0) starMap[r.name] = r.stargazers_count; });
-      ["stat-repos", "metric-repos"].forEach(id => {
+      ["stat-repos"].forEach(id => {
         const el = document.getElementById(id);
         if (el) { el.textContent = repos.length; el.dataset.to = repos.length; }
       });

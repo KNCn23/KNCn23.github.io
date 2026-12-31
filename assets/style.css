@@ -597,7 +597,23 @@ html:not(.motion) .g-pulses { display: none; }
   background: var(--card);
   overflow: hidden;
 }
-.metric { padding: 26px 26px; border-left: 1px solid var(--line); }
+.metric {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 26px 20px;
+  border-left: 1px solid var(--line);
+  color: var(--text);
+  transition: background 0.25s;
+}
+.metric:hover { color: var(--text); background: var(--signal-soft); }
+.metric:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
+/* each figure is drawn from its own numbers: 77 tests, 21 KB against 5.2 … */
+.metric-art { display: block; width: 100%; max-width: 224px; margin-bottom: 20px; }
+.metric-art .m-on { fill: var(--signal); }
+.metric-art .m-alt { fill: var(--text); }
+.metric-art .m-off { fill: none; stroke: var(--muted); stroke-width: 1; }
+.metric-art .m-line { fill: none; stroke: var(--body); stroke-width: 1.5; }
+.f-card { scroll-margin-top: 32px; } /* cards rise 32px as they appear */
 .metric:first-child { border-left: none; }
 .metric-num {
   display: block;
@@ -608,14 +624,19 @@ html:not(.motion) .g-pulses { display: none; }
 }
 .metric-num small { font-size: 1.1rem; font-weight: 500; color: var(--body); letter-spacing: 0; }
 .metric-label {
-  display: block;
-  margin-top: 10px;
-  font-family: var(--mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
+  margin: 12px 0 18px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--body);
 }
+.metric-src {
+  margin-top: auto;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--signal);
+}
+.metric-src i { display: inline-block; font-style: normal; transition: transform 0.25s; }
+.metric:hover .metric-src i { transform: translateY(3px); }
 
 /* ===== Buttons & chips ===== */
 .btn {
