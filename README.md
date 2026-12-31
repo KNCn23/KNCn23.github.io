@@ -5,7 +5,7 @@
 # kncn23.github.io
 
 **Personal portfolio of [Ata Kaan Can Olcay](https://github.com/KNCn23)** — Computer Engineering @ Başkent University
-Embedded systems · Edge AI · Systems programming · Optimization
+Systems architecture · Embedded software · Freelance web development
 
 [![Live](https://img.shields.io/badge/live-kncn23.github.io-123524?style=flat-square&labelColor=0a0c09)](https://kncn23.github.io)
 [![Deploy](https://img.shields.io/github/deployments/KNCn23/KNCn23.github.io/github-pages?style=flat-square&label=pages&labelColor=0a0c09&color=123524)](https://github.com/KNCn23/KNCn23.github.io/deployments)

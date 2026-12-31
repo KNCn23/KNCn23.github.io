@@ -36,7 +36,7 @@
   <!-- left: title block -->
   <text x="70" y="95" class="mono" font-size="16" fill="#b3b9a7">~/portfolio $ cat hero.txt</text>
   <text x="68" y="152" class="mono" font-size="52" font-weight="700" fill="url(#accent)">kncn23.github.io</text>
-  <text x="70" y="192" class="mono" font-size="17" fill="#e9ecdf">Embedded Systems &#183; Edge AI &#183; Optimization &#8212; personal portfolio</text>
+  <text x="70" y="192" class="mono" font-size="17" fill="#e9ecdf">Systems architecture &#183; Embedded &#183; Freelance web development</text>
 
   <!-- chips -->
   <g class="mono" font-size="13">

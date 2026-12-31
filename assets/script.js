@@ -9,13 +9,13 @@ const I18N = {
 
     "hero.hello": "Hi, my name is",
     "hero.title": "Turning ideas into <em>working software.</em>",
-    "hero.desc": "Final-year Computer Engineering student at Başkent University with internship experience in the Turkish defense industry. I build personal projects in edge-AI optimization, embedded software and systems programming — primarily in C, C++ and Python. Since July 2026 I also work as a freelance web developer.",
+    "hero.desc": "Final-year Computer Engineering student at Başkent University, focused on building system architectures: I design operating systems, databases and distributed systems from their parts up and make them run. I interned in the Turkish defense industry on radar software and edge AI. I also work as a freelance web developer.",
     "hero.tag2": "Embedded Systems",
     "hero.tag3": "Systems Programming",
     "hero.tag4": "Optimization",
     "hero.email": "Email me",
     "hero.country": "Türkiye",
-    "hero.doc": "Embedded · Edge AI · Systems programming",
+    "hero.doc": "Systems architecture · Embedded · Freelance web",
     "hero.cta1": "See the work",
     "hero.cv": "Download CV",
     "now.label": "Last worked on",
@@ -34,11 +34,11 @@ const I18N = {
     "live.many": "{n} busy tasks share the CPU, 10 ms at a time.",
     "live.crashed": "That task read an address with no memory behind it. The kernel killed it and carried on.",
     "live.chart": "CPU time of each task, live",
-    "tape.t1": "Embedded software",
-    "tape.t2": "Edge AI",
-    "tape.t3": "Systems programming",
-    "tape.t4": "Real-time systems",
-    "tape.t5": "Optimization",
+    "tape.t1": "System architecture",
+    "tape.t2": "Embedded software",
+    "tape.t3": "Distributed systems",
+    "tape.t4": "Edge AI",
+    "tape.t5": "Web development",
     "tape.t6": "Open to internships",
     "tape.t7": "Ankara, TR",
     "tape.t8": "Class of 2027",
@@ -46,7 +46,7 @@ const I18N = {
     "fig.cap": "Fig. 1 — Portrait",
 
     "spec.k1": "Focus",
-    "spec.v1": "Embedded & Edge AI",
+    "spec.v1": "Systems architecture",
     "spec.k2": "Languages",
     "spec.k3": "Graduation",
     "spec.v3": "Jan 2027",
@@ -58,16 +58,16 @@ const I18N = {
     "metric.cnn": "Neural network that reads handwritten digits, 97.9% right; it was 21 KB before INT8",
     "metric.maxy": "Unit tests, plus 97 end-to-end, behind a site in production",
 
-    "statement": "I write the software that sits <em>closest to the metal</em> — where every byte, every cycle and every millisecond has to be accounted for.",
+    "statement": "I build the parts and <em>the system they form</em>, from the processor to the kernel and from the disk to the network.",
     "about.title": "About Me",
-    "about.p1": "I'm a final-year computer engineering student focused on embedded systems and software that runs close to the hardware. I like building the whole thing myself: a RISC-V computer and the small operating system it boots, a SQL database that survives power cuts, a TCP/IP stack, and a language model that runs in plain C.",
-    "about.p2": "During my internships at BİTES and Meteksan Savunma I gained hands-on experience with edge-AI optimization for CNNs and embedded software development in the defense industry. I also build optimization tools with Google OR-Tools, including a university course scheduler and a vehicle routing solver.",
+    "about.p1": "I'm a final-year computer engineering student focused on building system architectures. I like building the whole thing myself: a RISC-V computer and the small operating system it boots, a SQL database that survives power cuts, a key-value store that keeps working when servers crash, and a language model that runs in plain C.",
+    "about.p2": "I developed CFAR radar applications at Meteksan Savunma and an edge-AI project at BİTES. Since July 2026 I have also been a freelance web developer: with Görkem Varna I built maxytrip.com and took it to production.",
     "about.p3": "Current focus areas:",
     "about.p4": "Before university, I played basketball at a professional level — a background that taught me discipline and teamwork.",
-    "about.l1": "Edge AI & model quantization (INT8, ONNX)",
-    "about.l2": "Bare-metal & RTOS development (AArch64, QEMU)",
-    "about.l3": "Network protocols & systems programming in C",
-    "about.l4": "Constraint programming with CP-SAT / OR-Tools",
+    "about.l1": "Operating systems, databases & distributed systems",
+    "about.l2": "Embedded software & RTOS (AArch64, RISC-V)",
+    "about.l3": "Edge AI & model quantization (INT8, ONNX)",
+    "about.l4": "Freelance web development",
     "about.s1": "Public repos",
     "about.s2": "Internships",
     "about.s3": "Demos in your browser",
@@ -81,10 +81,10 @@ const I18N = {
     "exp.f1desc": "Building websites and web applications for clients. Built and shipped maxytrip.com from scratch with Görkem Varna: a four-language tour, activity and car-rental platform with a multi-tour cart, coupon and pricing rules, QR-coded e-tickets, an admin panel and a CRM, covered by 553 unit and 97 end-to-end tests.",
     "exp.b1date": "Jan – Feb 2025 · Ankara",
     "exp.b1sub": "Defence & Aerospace Technologies",
-    "exp.b1desc": "Researched and developed optimization techniques for edge AI within classical CNN algorithms. Focused on performance and efficiency improvements for edge-level inference in defense and aerospace applications.",
+    "exp.b1desc": "Researched edge AI and developed an edge-AI project. The work was for the defense industry, so I can't share its details.",
     "exp.m1date": "Aug 2024 · Ankara",
     "exp.m1sub": "Defense Technologies",
-    "exp.m1desc": "Embedded software development in C, C++ and Python within a defense technology environment. Worked on software integration and deployment in embedded systems.",
+    "exp.m1desc": "Developed CFAR (constant false alarm rate) radar applications: a system that takes raw radar data from MATLAB and finds the anomalies in it, written in C++.",
     "exp.k1date": "Jul – Aug 2023 · Ankara",
     "exp.k1sub": "Software Development",
     "exp.k1desc": "Software development with a focus on code quality, optimization and team collaboration. Participated in code reviews and project delivery.",
@@ -114,7 +114,7 @@ const I18N = {
 
     "contact.kicker": "05 — Contact",
     "contact.title": "Always building, <em>always learning.</em>",
-    "contact.desc": "I'm open to internship and entry-level opportunities in embedded systems, edge AI and systems programming. Whether you have a question or just want to say hi — my inbox is open.",
+    "contact.desc": "I'm open to internship and entry-level roles in systems, embedded software and edge AI, and to freelance web projects. Whether you have a question or just want to say hi, my inbox is open.",
     "contact.cta": "Say Hello",
     "contact.cv": "Download CV (PDF)",
 
@@ -123,7 +123,7 @@ const I18N = {
 
     "rail.top": "Home",
 
-    "meta.desc": "Portfolio of Ata Kaan Can Olcay — final-year Computer Engineering student at Başkent University. Embedded systems, edge AI and systems programming projects in C, C++ and Python.",
+    "meta.desc": "Portfolio of Ata Kaan Can Olcay, a final-year Computer Engineering student who builds system architectures and works as a freelance web developer. Operating systems, databases, distributed systems and embedded software.",
     "gh.title": "Live from GitHub",
     "gh.stars": "total stars",
     "gh.push": "last push",
@@ -146,13 +146,13 @@ const I18N = {
 
     "hero.hello": "Merhaba, ben",
     "hero.title": "Fikirleri <em>çalışan yazılıma</em> dönüştürüyorum.",
-    "hero.desc": "Başkent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim; Türk savunma sanayisinde staj deneyimim var. Edge AI optimizasyonu, gömülü yazılım ve sistem programlama alanlarında ağırlıklı olarak C, C++ ve Python ile kişisel projeler geliştiriyorum. Temmuz 2026'dan beri serbest (freelance) web geliştirici olarak da çalışıyorum.",
+    "hero.desc": "Başkent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve sistem mimarileri kurmaya odaklanıyorum: işletim sistemlerini, veritabanlarını ve dağıtık sistemleri parçalarından başlayarak tasarlayıp çalışır hâle getiriyorum. Türk savunma sanayisinde radar yazılımı ve edge AI stajları yaptım. Aynı zamanda serbest web geliştiriciyim.",
     "hero.tag2": "Gömülü Sistemler",
     "hero.tag3": "Sistem Programlama",
     "hero.tag4": "Optimizasyon",
     "hero.email": "E-posta gönder",
     "hero.country": "Türkiye",
-    "hero.doc": "Gömülü · Edge AI · Sistem programlama",
+    "hero.doc": "Sistem mimarisi · Gömülü yazılım · Serbest web",
     "hero.cta1": "Projelere göz at",
     "hero.cv": "CV'yi indir",
     "now.label": "Son çalıştığım proje:",
@@ -171,11 +171,11 @@ const I18N = {
     "live.many": "{n} meşgul görev işlemciyi 10 ms'lik sıralarla paylaşıyor.",
     "live.crashed": "Görev, arkasında bellek olmayan bir adresi okudu. Çekirdek onu öldürdü ve çalışmaya devam etti.",
     "live.chart": "Her görevin işlemci süresi, canlı",
-    "tape.t1": "Gömülü yazılım",
-    "tape.t2": "Edge AI",
-    "tape.t3": "Sistem programlama",
-    "tape.t4": "Gerçek zamanlı sistemler",
-    "tape.t5": "Optimizasyon",
+    "tape.t1": "Sistem mimarisi",
+    "tape.t2": "Gömülü yazılım",
+    "tape.t3": "Dağıtık sistemler",
+    "tape.t4": "Edge AI",
+    "tape.t5": "Web geliştirme",
     "tape.t6": "Staja açık",
     "tape.t7": "Ankara",
     "tape.t8": "2027 mezunu",
@@ -183,7 +183,7 @@ const I18N = {
     "fig.cap": "Şek. 1 — Portre",
 
     "spec.k1": "Odak",
-    "spec.v1": "Gömülü & Edge AI",
+    "spec.v1": "Sistem mimarisi",
     "spec.k2": "Diller",
     "spec.k3": "Mezuniyet",
     "spec.v3": "Ocak 2027",
@@ -195,16 +195,16 @@ const I18N = {
     "metric.cnn": "El yazısı rakamları %97,9 doğrulukla okuyan sinir ağı; INT8'den önce 21 KB'tı",
     "metric.maxy": "Birim testi, ayrıca 97 uçtan uca test; yayındaki bir ürünün arkasında",
 
-    "statement": "Her baytın, her döngünün ve her milisaniyenin hesabının verildiği yerde, <em>donanıma en yakın</em> yazılımı yazıyorum.",
+    "statement": "Parçaları tek tek kurup <em>bütün bir sisteme</em> dönüştürüyorum: işlemciden çekirdeğe, diskten ağa.",
     "about.title": "Hakkımda",
-    "about.p1": "Gömülü sistemlere ve donanıma yakın çalışan yazılımlara odaklanan son sınıf bilgisayar mühendisliği öğrencisiyim. Bir şeyi baştan sona kendim kurmayı seviyorum: bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi, elektrik kesintisinden sağ çıkan bir SQL veritabanı, bir TCP/IP yığını ve saf C ile çalışan bir dil modeli.",
-    "about.p2": "BİTES ve Meteksan Savunma stajlarımda, savunma sanayisinde CNN'ler için edge-AI optimizasyonu ve gömülü yazılım geliştirme konularında uygulamalı deneyim kazandım. Ayrıca Google OR-Tools ile optimizasyon araçları geliştiriyorum; üniversite ders programı planlayıcısı ve araç rotalama çözücüsü bunlara örnek.",
+    "about.p1": "Sistem mimarileri kurmaya odaklanan son sınıf bilgisayar mühendisliği öğrencisiyim. Bir şeyi baştan sona kendim kurmayı seviyorum: bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi, elektrik kesintisinden sağ çıkan bir SQL veritabanı, sunucular çökse de çalışan bir anahtar-değer deposu ve saf C ile çalışan bir dil modeli.",
+    "about.p2": "Meteksan Savunma'da CFAR radar uygulamaları, BİTES'te bir edge AI projesi geliştirdim. Temmuz 2026'dan beri serbest web geliştirici olarak da çalışıyorum; Görkem Varna ile birlikte maxytrip.com'u kurup yayına aldık.",
     "about.p3": "Odaklandığım alanlar:",
     "about.p4": "Üniversite öncesinde profesyonel düzeyde basketbol oynadım; bu deneyim bana disiplin ve takım çalışması kazandırdı.",
-    "about.l1": "Edge AI ve model nicemleme (INT8, ONNX)",
-    "about.l2": "Bare-metal ve RTOS geliştirme (AArch64, QEMU)",
-    "about.l3": "C ile ağ protokolleri ve sistem programlama",
-    "about.l4": "CP-SAT / OR-Tools ile kısıt programlama",
+    "about.l1": "İşletim sistemleri, veritabanları ve dağıtık sistemler",
+    "about.l2": "Gömülü yazılım ve RTOS (AArch64, RISC-V)",
+    "about.l3": "Edge AI ve model nicemleme (INT8, ONNX)",
+    "about.l4": "Serbest web geliştirme",
     "about.s1": "Açık repo",
     "about.s2": "Staj",
     "about.s3": "Tarayıcıda demo",
@@ -218,10 +218,10 @@ const I18N = {
     "exp.f1desc": "Müşteriler için web siteleri ve web uygulamaları geliştiriyorum. Görkem Varna ile maxytrip.com'u sıfırdan geliştirip yayına aldık: çok turlu sepet, kupon ve fiyat kuralları, QR kodlu e-bilet, yönetim paneli ve CRM içeren dört dilli tur, aktivite ve araç kiralama platformu; 553 birim ve 97 uçtan uca testle korunuyor.",
     "exp.b1date": "Oca – Şub 2025 · Ankara",
     "exp.b1sub": "Savunma ve Havacılık Teknolojileri",
-    "exp.b1desc": "Klasik CNN algoritmalarında edge AI için optimizasyon teknikleri araştırdım ve geliştirdim. Savunma ve havacılık uygulamalarında uç nokta çıkarımı (edge inference) için performans ve verimlilik iyileştirmelerine odaklandım.",
+    "exp.b1desc": "Edge AI üzerine araştırma yaptım ve bir edge AI projesi geliştirdim. Çalışma savunma sanayisi kapsamında olduğu için ayrıntılarını paylaşamıyorum.",
     "exp.m1date": "Ağu 2024 · Ankara",
     "exp.m1sub": "Savunma Teknolojileri",
-    "exp.m1desc": "Savunma teknolojisi ortamında C, C++ ve Python ile gömülü yazılım geliştirme. Gömülü sistemlerde yazılım entegrasyonu ve dağıtımı üzerine çalıştım.",
+    "exp.m1desc": "CFAR (sabit yanlış alarm oranı) radar uygulamaları geliştirdim: ham radar verisini MATLAB'den alıp içindeki anomalileri bulan, C++ ile yazdığım bir sistem.",
     "exp.k1date": "Tem – Ağu 2023 · Ankara",
     "exp.k1sub": "Yazılım Geliştirme",
     "exp.k1desc": "Kod kalitesi, optimizasyon ve ekip çalışmasına odaklı yazılım geliştirme. Kod incelemelerine ve proje teslimine katıldım.",
@@ -251,7 +251,7 @@ const I18N = {
 
     "contact.kicker": "05 — İletişim",
     "contact.title": "Hep geliştiriyorum, <em>hep öğreniyorum.</em>",
-    "contact.desc": "Gömülü sistemler, edge AI ve sistem programlama alanlarında staj ve yeni mezun pozisyonlarına açığım. Bir sorunuz varsa ya da sadece merhaba demek isterseniz — kutum açık.",
+    "contact.desc": "Sistem yazılımı, gömülü yazılım ve edge AI alanlarında staj ve yeni mezun pozisyonlarına, ayrıca serbest web projelerine açığım. Bir sorunuz varsa ya da sadece merhaba demek isterseniz kutum açık.",
     "contact.cta": "Merhaba De",
     "contact.cv": "CV'yi İndir (PDF)",
 
@@ -260,7 +260,7 @@ const I18N = {
 
     "rail.top": "Başlangıç",
 
-    "meta.desc": "Ata Kaan Can Olcay'ın portfolyosu — Başkent Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi. C, C++ ve Python ile gömülü sistemler, edge AI ve sistem programlama projeleri.",
+    "meta.desc": "Ata Kaan Can Olcay'ın portfolyosu: sistem mimarileri kuran ve serbest web geliştiricilik yapan bilgisayar mühendisliği son sınıf öğrencisi. İşletim sistemleri, veritabanları, dağıtık sistemler ve gömülü yazılım.",
     "gh.title": "GitHub'dan Canlı",
     "gh.stars": "toplam yıldız",
     "gh.push": "son push",
@@ -389,6 +389,21 @@ const ART = {
     <g class="stage" style="--d:2.3s"><rect class="stage-box" x="292" y="36" width="92" height="24" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="338" y="52" font-size="11" fill="var(--accent)" text-anchor="middle">time, ...</text></g>
   </svg>`,
 
+  raft: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
+    <circle cx="140" cy="28" r="7" fill="var(--accent)" stroke="var(--accent)"/>
+    <text x="120" y="32" font-size="10" fill="var(--accent)" text-anchor="end">node 1</text><text x="158" y="32" font-size="10" fill="var(--accent)">leader</text>
+    <g class="stage" style="--d:0.0s"><rect class="stage-box" x="250" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="284" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="318" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="352" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="386" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="420" y="18" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="454" y="18" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="488" y="18" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="522" y="18" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="556" y="18" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <circle cx="140" cy="60" r="7" fill="none" stroke="var(--ink)"/>
+    <text x="120" y="64" font-size="10" fill="var(--ink)" text-anchor="end">node 2</text><text x="158" y="64" font-size="10" fill="var(--ink)">follower</text>
+    <g class="stage" style="--d:0.6s"><rect class="stage-box" x="250" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="284" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="318" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="352" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="386" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="420" y="50" width="28" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><rect class="stage-box" x="454" y="50" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="488" y="50" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="522" y="50" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/><rect class="stage-box" x="556" y="50" width="28" height="20" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <circle cx="140" cy="92" r="7" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/>
+    <text x="120" y="96" font-size="10" fill="var(--text-dim)" text-anchor="end">node 3</text><text x="158" y="96" font-size="10" fill="var(--text-dim)">crashed</text>
+    <rect x="250" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/><rect x="284" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/><rect x="318" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/><rect x="352" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/><rect x="386" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/><rect x="420" y="82" width="28" height="20" fill="none" stroke="var(--text-dim)" stroke-dasharray="2 3"/>
+    <text x="622" y="44" font-size="11" fill="var(--ink)">2 of 3 agree,</text>
+    <text x="622" y="60" font-size="11" fill="var(--accent)">writing goes on</text>
+    <text x="622" y="96" font-size="9" fill="var(--text-dim)">node 3 catches up later</text>
+  </svg>`,
+
   lanes: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
     <path d="M18 3H600M18 26H600M18 49H600M18 72H600M18 95H600M18 118H600" stroke="var(--border)"/>
     <text x="18" y="18" font-size="10" fill="var(--ink)">idle</text>
@@ -490,6 +505,20 @@ const FEATURED = [
     },
     en: "A SQL database written from scratch: a disk-backed B+tree, transactions, and a write-ahead log that recovers after a crash. Every change is tested against SQLite and on a simulated disk that loses power at random moments. The live demo runs the same C code in your browser: insert rows, watch the tree split and merge, then cut the power.",
     tr: "Sıfırdan yazılmış bir SQL veritabanı: disk üzerinde B+tree, transaction'lar ve çökmeden sonra veriyi kurtaran bir ön yazma günlüğü (WAL). Her değişiklik SQLite ile karşılaştırılarak ve rastgele anlarda elektriği kesilen sahte bir diskte test ediliyor. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: satır ekle, ağacın bölünüp birleşmesini izle, sonra elektriği kes."
+  },
+  {
+    repo: "raft-kv", art: ART.raft, cat: "systems", lang: "Go", langColor: "#00ADD8",
+    wide: true,
+    tags: ["Raft", "Distributed systems", "Linearizability", "WebAssembly"],
+    demo: "https://kncn23.github.io/raft-kv/",
+    spec: {
+      en: [["Algorithm", "Raft, from scratch"], ["Dependencies", "none"], ["Simulated clusters", "2,000 per test run"],
+           ["Planted mistakes", "16 of 16 caught"], ["Checked for", "linearizability"]],
+      tr: [["Algoritma", "sıfırdan Raft"], ["Bağımlılık", "yok"], ["Simüle edilen küme", "her testte 2.000"],
+           ["Bilerek konan hata", "16'da 16 yakalandı"], ["Denetlenen", "doğrusallaştırılabilirlik"]]
+    },
+    en: "A key-value store copied across several servers that keeps working when some of them crash. The servers agree through the Raft algorithm, written from scratch in Go and tested in a simulation that loses messages, splits the network and cuts the power. In the live demo you crash the leader and watch the others elect a new one.",
+    tr: "Birkaç sunucuya kopyalanan ve bazıları çökse de çalışmayı sürdüren bir anahtar-değer deposu. Sunucular, Go ile sıfırdan yazılmış Raft algoritmasıyla anlaşıyor; mesajları kaybeden, ağı bölen ve elektriği kesen bir simülasyonda test ediliyor. Canlı demoda lideri çökertip diğerlerinin yenisini seçmesini izleyebilirsin."
   },
   {
     repo: "f1-race-simulator", art: ART.whatif, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
@@ -817,7 +846,7 @@ let ghRepos = null;
 const LANG_COLORS = {
   "C": "#555555", "C++": "#f34b7d", "Python": "#3572A5", "Java": "#b07219",
   "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "HTML": "#e34c26",
-  "CSS": "#563d7c", "Shell": "#89e051"
+  "CSS": "#563d7c", "Go": "#00ADD8", "Shell": "#89e051"
 };
 
 function renderGhPanel() {
