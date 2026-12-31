@@ -787,6 +787,10 @@ function setLang(lang) {
     if (val) el.innerHTML = val;
   });
 
+  document.querySelectorAll('a[href^="assets/cv/"]').forEach(a => {
+    a.setAttribute("href", `assets/cv/Ata-Kaan-Can-Olcay-CV${lang === "tr" ? "-TR" : ""}.pdf`);
+  });
+
   document.getElementById("lang-en").classList.toggle("active", lang === "en");
   document.getElementById("lang-tr").classList.toggle("active", lang === "tr");
 
