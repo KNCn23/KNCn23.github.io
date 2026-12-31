@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0c09">
+  <title>Page not found — Ata Kaan Can Olcay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/style.css?v=20261231c">
+  <style>
+    .lost { min-height: 100vh; max-width: 720px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; justify-content: center; }
+    .lost h1 { font-size: clamp(2.2rem, 7vw, 3.8rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+    .lost p { margin: 18px 0 28px; color: var(--body); }
+    .lost pre { margin-bottom: 32px; padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--body); font: 0.8rem/1.7 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+    .lost pre b { font-weight: 500; color: var(--signal); }
+    .lost div { display: flex; flex-wrap: wrap; gap: 10px; }
+  </style>
+</head>
+<body>
+  <main class="lost">
+    <h1 id="title">There is no page here.</h1>
+    <p id="text">The address may be mistyped, or the page has moved.</p>
+    <pre>[trap] load page fault: <b id="path">/</b>
+[trap] page killed
+The site is still here.</pre>
+    <div>
+      <a class="btn btn-primary" id="home" href="/">Go to the home page</a>
+      <a class="btn btn-ghost" id="projects" href="/#projects">See the projects</a>
+    </div>
+  </main>
+  <script>
+    document.getElementById("path").textContent = location.pathname;
+    let lang = null;
+    try { lang = localStorage.getItem("lang"); } catch { /* storage is blocked */ }
+    if ((lang || navigator.language || "").toLowerCase().startsWith("tr")) {
+      const tr = {
+        title: "Burada bir sayfa yok.",
+        text: "Adres yanlış yazılmış ya da sayfa taşınmış olabilir.",
+        home: "Ana sayfaya git",
+        projects: "Projelere göz at"
+      };
+      for (const id in tr) document.getElementById(id).textContent = tr[id];
+      document.documentElement.lang = "tr";
+      document.title = "Sayfa bulunamadı — Ata Kaan Can Olcay";
+    }
+  </script>
+</body>
+</html>

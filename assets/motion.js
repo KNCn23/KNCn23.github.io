@@ -274,6 +274,10 @@
     let last = performance.now();
     const t0 = last;
     const loop = now => {
+      raf = requestAnimationFrame(loop);
+      // 60 frames a second are plenty, and 30 once the bundle is a soft glow.
+      // Fast screens would otherwise draw this two or three times as often.
+      if (now - last < (scale === softScale ? 32 : 15.5)) return;
       const dt = Math.min(64, now - last);
       last = now;
       current += (target - current) * (1 - Math.pow(1 - 0.07, dt / 16.67));
@@ -281,7 +285,6 @@
       pickScale(b);
       draw((now - t0) / 1000, current, b);
       setMask(b);
-      raf = requestAnimationFrame(loop);
     };
     const run = () => { if (!raf && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(loop); } };
     const stop = () => { cancelAnimationFrame(raf); raf = 0; };
@@ -390,7 +393,6 @@
   // The target is re-read every frame: the live GitHub fetch may update
   // the repo count while the animation is still running.
   function countUp(el) {
-    const dec = parseInt(el.dataset.dec || "0", 10);
     const from = parseFloat(el.dataset.from || "0");
     const dur = 1500;
     const t0 = performance.now();
@@ -399,7 +401,7 @@
       const t = Math.min(1, (now - t0) / dur);
       const to = parseFloat(el.dataset.to);
       const val = from + (to - from) * (t === 1 ? 1 : ease(t));
-      el.textContent = val.toFixed(dec);
+      el.textContent = countText(el, val);
       if (t < 1) requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
@@ -418,6 +420,21 @@
       });
     }, { threshold: 0.6 });
     counts.forEach(el => obs.observe(el));
+  }
+
+  /* ===================== Rest while out of sight ===================== */
+  // Endless loops keep costing CPU time off screen, so each block that has
+  // one is paused until it scrolls back into view.
+  function restOffScreen() {
+    if (!("IntersectionObserver" in window)) return;
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(({ target, isIntersecting }) => {
+        target.classList.toggle("asleep", !isIntersecting);
+        target.querySelectorAll("svg.hero-graph").forEach(svg =>
+          isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations());
+      });
+    });
+    document.querySelectorAll(".hero, .tapes").forEach(el => obs.observe(el));
   }
 
   /* ===================== Live project diagrams ===================== */
@@ -464,6 +481,7 @@
   fillMarquees();
   setupCounts();
   setupLiveDiagrams();
+  restOffScreen();
   if (finePointer && !(gsapOn && window.Lenis)) smoothWheel();
 
   // a language switch rewrites these; split them again (fx.js owns the

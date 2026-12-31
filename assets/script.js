@@ -17,6 +17,32 @@ const I18N = {
     "hero.country": "Türkiye",
     "hero.doc": "Embedded · Edge AI · Systems programming",
     "hero.cta1": "See the work",
+    "hero.cv": "Download CV",
+    "now.label": "Last worked on",
+    "proj.showall": "Show all {n}",
+    "proj.showless": "Show fewer",
+    "live.run": "Run it here",
+    "live.stop": "Turn off",
+    "live.loading": "Loading the machine…",
+    "live.fail": "The demo could not be loaded.",
+    "live.spin": "Start a busy task",
+    "live.crash": "Crash a task",
+    "live.kill": "Stop a busy task",
+    "live.free": "free",
+    "live.idle": "This is a real kernel, running now at 1/8 speed so you can follow it. It has nothing to do yet: start a busy task.",
+    "live.one": "One busy task has the CPU to itself. Start another and they take turns, 10 ms each.",
+    "live.many": "{n} busy tasks share the CPU, 10 ms at a time.",
+    "live.crashed": "That task read an address with no memory behind it. The kernel killed it and carried on.",
+    "live.chart": "CPU time of each task, live",
+    "tape.t1": "Embedded software",
+    "tape.t2": "Edge AI",
+    "tape.t3": "Systems programming",
+    "tape.t4": "Real-time systems",
+    "tape.t5": "Optimization",
+    "tape.t6": "Open to internships",
+    "tape.t7": "Ankara, TR",
+    "tape.t8": "Class of 2027",
+    "tape.t9": "Let's build something",
     "fig.cap": "Fig. 1 — Portrait",
 
     "spec.k1": "Focus",
@@ -34,7 +60,7 @@ const I18N = {
 
     "statement": "I write the software that sits <em>closest to the metal</em> — where every byte, every cycle and every millisecond has to be accounted for.",
     "about.title": "About Me",
-    "about.p1": "I'm a final-year computer engineering student focused on embedded systems and software that runs close to the hardware. My personal projects include a TCP/IP stack written from scratch, a bare-metal ARM operating system and a small real-time operating system.",
+    "about.p1": "I'm a final-year computer engineering student focused on embedded systems and software that runs close to the hardware. I like building the whole thing myself: a RISC-V computer and the small operating system it boots, a SQL database that survives power cuts, a TCP/IP stack, and a language model that runs in plain C.",
     "about.p2": "During my internships at BİTES and Meteksan Savunma I gained hands-on experience with edge-AI optimization for CNNs and embedded software development in the defense industry. I also build optimization tools with Google OR-Tools, including a university course scheduler and a vehicle routing solver.",
     "about.p3": "Current focus areas:",
     "about.p4": "Before university, I played basketball at a professional level — a background that taught me discipline and teamwork.",
@@ -44,7 +70,7 @@ const I18N = {
     "about.l4": "Constraint programming with CP-SAT / OR-Tools",
     "about.s1": "Public repos",
     "about.s2": "Internships",
-    "about.s3": "Languages used",
+    "about.s3": "Demos in your browser",
     "about.s4": "Graduation",
 
     "exp.title": "Experience",
@@ -128,6 +154,32 @@ const I18N = {
     "hero.country": "Türkiye",
     "hero.doc": "Gömülü · Edge AI · Sistem programlama",
     "hero.cta1": "Projelere göz at",
+    "hero.cv": "CV'yi indir",
+    "now.label": "Son çalıştığım proje:",
+    "proj.showall": "Tümünü göster ({n})",
+    "proj.showless": "Daha az göster",
+    "live.run": "Burada çalıştır",
+    "live.stop": "Kapat",
+    "live.loading": "Makine yükleniyor…",
+    "live.fail": "Demo yüklenemedi.",
+    "live.spin": "Meşgul görev başlat",
+    "live.crash": "Bir görevi çökert",
+    "live.kill": "Meşgul görevi durdur",
+    "live.free": "boş",
+    "live.idle": "Bu gerçek bir çekirdek ve şu an çalışıyor; izleyebilmen için 8 kat yavaşlatıldı. Henüz işi yok: meşgul bir görev başlat.",
+    "live.one": "Tek meşgul görev işlemciyi tek başına kullanıyor. Bir tane daha başlat, 10 ms'lik sıralarla paylaşsınlar.",
+    "live.many": "{n} meşgul görev işlemciyi 10 ms'lik sıralarla paylaşıyor.",
+    "live.crashed": "Görev, arkasında bellek olmayan bir adresi okudu. Çekirdek onu öldürdü ve çalışmaya devam etti.",
+    "live.chart": "Her görevin işlemci süresi, canlı",
+    "tape.t1": "Gömülü yazılım",
+    "tape.t2": "Edge AI",
+    "tape.t3": "Sistem programlama",
+    "tape.t4": "Gerçek zamanlı sistemler",
+    "tape.t5": "Optimizasyon",
+    "tape.t6": "Staja açık",
+    "tape.t7": "Ankara",
+    "tape.t8": "2027 mezunu",
+    "tape.t9": "Birlikte bir şey yapalım",
     "fig.cap": "Şek. 1 — Portre",
 
     "spec.k1": "Odak",
@@ -145,7 +197,7 @@ const I18N = {
 
     "statement": "Her baytın, her döngünün ve her milisaniyenin hesabının verildiği yerde, <em>donanıma en yakın</em> yazılımı yazıyorum.",
     "about.title": "Hakkımda",
-    "about.p1": "Gömülü sistemlere ve donanıma yakın çalışan yazılımlara odaklanan son sınıf bilgisayar mühendisliği öğrencisiyim. Kişisel projelerim arasında sıfırdan yazdığım bir TCP/IP yığını, bare-metal bir ARM işletim sistemi ve küçük bir gerçek zamanlı işletim sistemi (RTOS) bulunuyor.",
+    "about.p1": "Gömülü sistemlere ve donanıma yakın çalışan yazılımlara odaklanan son sınıf bilgisayar mühendisliği öğrencisiyim. Bir şeyi baştan sona kendim kurmayı seviyorum: bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi, elektrik kesintisinden sağ çıkan bir SQL veritabanı, bir TCP/IP yığını ve saf C ile çalışan bir dil modeli.",
     "about.p2": "BİTES ve Meteksan Savunma stajlarımda, savunma sanayisinde CNN'ler için edge-AI optimizasyonu ve gömülü yazılım geliştirme konularında uygulamalı deneyim kazandım. Ayrıca Google OR-Tools ile optimizasyon araçları geliştiriyorum; üniversite ders programı planlayıcısı ve araç rotalama çözücüsü bunlara örnek.",
     "about.p3": "Odaklandığım alanlar:",
     "about.p4": "Üniversite öncesinde profesyonel düzeyde basketbol oynadım; bu deneyim bana disiplin ve takım çalışması kazandırdı.",
@@ -155,7 +207,7 @@ const I18N = {
     "about.l4": "CP-SAT / OR-Tools ile kısıt programlama",
     "about.s1": "Açık repo",
     "about.s2": "Staj",
-    "about.s3": "Kullanılan dil",
+    "about.s3": "Tarayıcıda demo",
     "about.s4": "Mezuniyet",
 
     "exp.title": "Deneyim",
@@ -268,62 +320,7 @@ const ART = {
     </g>
   </svg>`,
 
-  rtos: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <g font-family="monospace" font-size="9" fill="var(--text-dim)">
-      <text x="12" y="24">T0</text><text x="12" y="52">T1</text><text x="12" y="80">T2</text>
-    </g>
-    <line x1="38" y1="20" x2="385" y2="20" stroke="var(--border)"/>
-    <line x1="38" y1="48" x2="385" y2="48" stroke="var(--border)"/>
-    <line x1="38" y1="76" x2="385" y2="76" stroke="var(--border)"/>
-    <g stroke="var(--border)" stroke-dasharray="3 4">
-      <line x1="108" y1="8" x2="108" y2="88"/><line x1="178" y1="8" x2="178" y2="88"/>
-      <line x1="248" y1="8" x2="248" y2="88"/><line x1="318" y1="8" x2="318" y2="88"/>
-    </g>
-    <g>
-      <rect class="rtos-task" style="--d:0s" x="38" y="15" width="70" height="10" fill="var(--accent)"/>
-      <rect class="rtos-task" style="--d:.8s" x="108" y="43" width="70" height="10" fill="var(--ink)"/>
-      <rect class="rtos-task" style="--d:1.6s" x="178" y="71" width="70" height="10" fill="var(--accent-2)"/>
-      <rect class="rtos-task" style="--d:2.4s" x="248" y="15" width="70" height="10" fill="var(--accent)"/>
-      <rect class="rtos-task" style="--d:3.2s" x="318" y="43" width="67" height="10" fill="var(--ink)"/>
-    </g>
-    <line class="rtos-head" x1="38" y1="6" x2="38" y2="90" stroke="var(--accent)" stroke-width="1.5"/>
-    <text x="385" y="94" font-family="monospace" font-size="8" fill="var(--text-dim)" text-anchor="end">context switch →</text>
-  </svg>`,
 
-  microcnn: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <g class="stage" style="--d:0s">
-      <rect class="stage-box" x="14" y="26" width="44" height="44" fill="none" stroke="var(--border)"/>
-      <g fill="var(--ink)">
-        <rect x="20" y="44" width="6" height="6" opacity=".3"/><rect x="26" y="38" width="6" height="6" opacity=".7"/><rect x="32" y="38" width="6" height="6" opacity=".9"/><rect x="38" y="44" width="6" height="6" opacity=".6"/><rect x="44" y="50" width="6" height="6" opacity=".4"/>
-        <rect x="32" y="44" width="6" height="6" opacity=".8"/><rect x="32" y="50" width="6" height="6" opacity=".7"/><rect x="32" y="56" width="6" height="6" opacity=".5"/>
-      </g>
-    </g>
-    <text x="68" y="52" font-size="12" fill="var(--text-dim)">→</text>
-    <g class="stage" style="--d:.55s">
-      <rect x="88" y="30" width="30" height="30" fill="none" stroke="var(--border)"/>
-      <rect x="96" y="38" width="30" height="30" fill="none" stroke="var(--border)"/>
-      <rect class="stage-box" x="104" y="46" width="30" height="30" fill="var(--paper-2)" stroke="var(--ink)"/>
-      <text x="119" y="90" font-family="monospace" font-size="7" fill="var(--text-dim)" text-anchor="middle">conv</text>
-    </g>
-    <text x="142" y="52" font-size="12" fill="var(--text-dim)">→</text>
-    <g class="stage" style="--d:1.1s" font-family="monospace">
-      <rect class="stage-box" x="160" y="38" width="58" height="22" fill="var(--accent-soft)" stroke="var(--accent)"/>
-      <text x="189" y="53" font-size="11" fill="var(--accent)" text-anchor="middle">INT8</text>
-      <text x="189" y="74" font-size="7" fill="var(--text-dim)" text-anchor="middle">5.2 KB</text>
-    </g>
-    <text x="226" y="52" font-size="12" fill="var(--text-dim)">→</text>
-    <g class="stage" style="--d:1.65s" font-family="monospace">
-      <rect class="stage-box" x="244" y="34" width="52" height="30" fill="var(--paper-2)" stroke="var(--ink)"/>
-      <text x="270" y="47" font-size="11" fill="var(--ink)" text-anchor="middle">pure C</text>
-      <text x="270" y="59" font-size="7" fill="var(--text-dim)" text-anchor="middle">int32 acc</text>
-    </g>
-    <text x="304" y="52" font-size="12" fill="var(--text-dim)">→</text>
-    <g font-family="monospace">
-      <text x="356" y="44" font-size="9" fill="var(--accent)" text-anchor="middle">bit-exact</text>
-      <text class="cnn-out" x="356" y="62" font-size="22" font-weight="700" fill="var(--accent)" text-anchor="middle">7</text>
-      <text x="356" y="76" font-size="7" fill="var(--text-dim)" text-anchor="middle">argmax</text>
-    </g>
-  </svg>`,
 
   btree: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
     <g fill="none" stroke="var(--border)">
@@ -376,6 +373,22 @@ const ART = {
     <text x="722" y="70" font-size="9" fill="var(--accent)">0 rows lost</text>
   </svg>`,
 
+  llm: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
+    <g class="stage" style="--d:0.0s"><rect class="stage-box" x="14" y="10" width="66" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><text x="47" y="24" font-size="10" fill="var(--ink)" text-anchor="middle">Once</text></g>
+    <path d="M80 20C104 20 104 48 128 48" fill="none" stroke="var(--border)"/>
+    <g class="stage" style="--d:0.3s"><rect class="stage-box" x="14" y="38" width="66" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><text x="47" y="52" font-size="10" fill="var(--ink)" text-anchor="middle">upon</text></g>
+    <path d="M80 48C104 48 104 48 128 48" fill="none" stroke="var(--border)"/>
+    <g class="stage" style="--d:0.6s"><rect class="stage-box" x="14" y="66" width="66" height="20" fill="var(--paper-2)" stroke="var(--ink)"/><text x="47" y="80" font-size="10" fill="var(--ink)" text-anchor="middle">a</text></g>
+    <path d="M80 76C104 76 104 48 128 48" fill="none" stroke="var(--border)"/>
+    <g class="stage" style="--d:1.0s"><rect class="stage-box" x="128" y="16" width="24" height="64" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <g class="stage" style="--d:1.3s"><rect class="stage-box" x="162" y="16" width="24" height="64" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <g class="stage" style="--d:1.6s"><rect class="stage-box" x="196" y="16" width="24" height="64" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <g class="stage" style="--d:1.9s"><rect class="stage-box" x="230" y="16" width="24" height="64" fill="var(--accent-soft)" stroke="var(--accent)"/></g>
+    <text x="191" y="93" font-size="8" fill="var(--text-dim)" text-anchor="middle">4 transformer layers</text>
+    <path d="M254 48H292" stroke="var(--accent)" fill="none"/>
+    <g class="stage" style="--d:2.3s"><rect class="stage-box" x="292" y="36" width="92" height="24" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="338" y="52" font-size="11" fill="var(--accent)" text-anchor="middle">time, ...</text></g>
+  </svg>`,
+
   lanes: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
     <path d="M18 3H600M18 26H600M18 49H600M18 72H600M18 95H600M18 118H600" stroke="var(--border)"/>
     <text x="18" y="18" font-size="10" fill="var(--ink)">idle</text>
@@ -409,73 +422,9 @@ const ART = {
     <text x="582" y="94" font-size="10" fill="var(--accent)">53% chance</text>
   </svg>`,
 
-  kws: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <polyline points="18,48 26,36 33,60 40,28 47,66 54,38 61,56 68,44 75,52 82,34 89,60 96,46 103,50 110,48"
-      fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".85"/>
-    <text x="128" y="52" font-size="11" fill="var(--text-dim)">→</text>
-    <g>
-      <rect x="150" y="16" width="13" height="13" fill="var(--accent)" opacity=".25"/><rect x="165" y="16" width="13" height="13" fill="var(--accent)" opacity=".7"/><rect x="180" y="16" width="13" height="13" fill="var(--accent)" opacity=".4"/><rect x="195" y="16" width="13" height="13" fill="var(--accent)" opacity=".15"/>
-      <rect x="150" y="31" width="13" height="13" fill="var(--accent)" opacity=".6"/><rect x="165" y="31" width="13" height="13" fill="var(--accent)" opacity=".9"/><rect x="180" y="31" width="13" height="13" fill="var(--accent)" opacity=".3"/><rect x="195" y="31" width="13" height="13" fill="var(--accent)" opacity=".45"/>
-      <rect x="150" y="46" width="13" height="13" fill="var(--accent)" opacity=".35"/><rect x="165" y="46" width="13" height="13" fill="var(--accent)" opacity=".5"/><rect x="180" y="46" width="13" height="13" fill="var(--accent)" opacity=".8"/><rect x="195" y="46" width="13" height="13" fill="var(--accent)" opacity=".25"/>
-      <rect x="150" y="61" width="13" height="13" fill="var(--accent)" opacity=".2"/><rect x="165" y="61" width="13" height="13" fill="var(--accent)" opacity=".4"/><rect x="180" y="61" width="13" height="13" fill="var(--accent)" opacity=".55"/><rect x="195" y="61" width="13" height="13" fill="var(--accent)" opacity=".7"/>
-    </g>
-    <text x="225" y="52" font-size="11" fill="var(--text-dim)">→</text>
-    <g stroke="var(--border)">
-      <line x1="262" y1="22" x2="318" y2="34"/><line x1="262" y1="22" x2="318" y2="60"/>
-      <line x1="262" y1="48" x2="318" y2="34"/><line x1="262" y1="48" x2="318" y2="60"/>
-      <line x1="262" y1="74" x2="318" y2="34"/><line x1="262" y1="74" x2="318" y2="60"/>
-      <line x1="318" y1="34" x2="368" y2="48"/><line x1="318" y1="60" x2="368" y2="48"/>
-    </g>
-    <g fill="var(--bg-card)" stroke="var(--accent-2)" stroke-width="1.5">
-      <circle cx="262" cy="22" r="6"/><circle cx="262" cy="48" r="6"/><circle cx="262" cy="74" r="6"/>
-      <circle cx="318" cy="34" r="6"/><circle cx="318" cy="60" r="6"/>
-    </g>
-    <circle cx="368" cy="48" r="7" fill="var(--accent-2)" opacity=".9"/>
-  </svg>`,
 
-  sca: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <polyline points="16,30 28,26 40,34 52,22 64,36 76,28 88,32 100,20 112,38 124,26 136,32 148,24 160,34 172,28 184,30 196,22 208,36 220,26 232,34 244,28 256,30 268,24 280,34 292,28 304,32 316,26 328,30 340,24 352,34 364,28 376,30"
-      fill="none" stroke="var(--text-dim)" stroke-width="1" opacity=".6"/>
-    <polyline points="184,30 196,22 208,36 220,26 232,34 244,28" fill="none" stroke="var(--accent)" stroke-width="2"/>
-    <line x1="16" y1="84" x2="384" y2="84" stroke="var(--border)"/>
-    <g fill="var(--text-dim)" opacity=".6">
-      <rect x="40" y="76" width="5" height="8"/><rect x="70" y="78" width="5" height="6"/>
-      <rect x="100" y="75" width="5" height="9"/><rect x="130" y="78" width="5" height="6"/>
-      <rect x="160" y="76" width="5" height="8"/><rect x="250" y="77" width="5" height="7"/>
-      <rect x="280" y="75" width="5" height="9"/><rect x="310" y="78" width="5" height="6"/>
-      <rect x="340" y="76" width="5" height="8"/>
-    </g>
-    <rect x="208" y="50" width="6" height="34" fill="var(--accent)"/>
-    <text x="222" y="58" font-family="monospace" font-size="8" fill="var(--accent)">key byte ✓</text>
-  </svg>`,
 
-  sched: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <g font-family="monospace" font-size="8" fill="var(--text-dim)" text-anchor="middle">
-      <text x="73" y="12">Mon</text><text x="141" y="12">Tue</text><text x="209" y="12">Wed</text>
-      <text x="277" y="12">Thu</text><text x="345" y="12">Fri</text>
-    </g>
-    <g fill="none" stroke="var(--border)">
-      <rect x="42" y="18" width="62" height="16" rx="2"/><rect x="110" y="18" width="62" height="16" rx="2"/><rect x="178" y="18" width="62" height="16" rx="2"/><rect x="246" y="18" width="62" height="16" rx="2"/><rect x="314" y="18" width="62" height="16" rx="2"/>
-      <rect x="42" y="38" width="62" height="16" rx="2"/><rect x="110" y="38" width="62" height="16" rx="2"/><rect x="178" y="38" width="62" height="16" rx="2"/><rect x="246" y="38" width="62" height="16" rx="2"/><rect x="314" y="38" width="62" height="16" rx="2"/>
-      <rect x="42" y="58" width="62" height="16" rx="2"/><rect x="110" y="58" width="62" height="16" rx="2"/><rect x="178" y="58" width="62" height="16" rx="2"/><rect x="246" y="58" width="62" height="16" rx="2"/><rect x="314" y="58" width="62" height="16" rx="2"/>
-    </g>
-    <g rx="2">
-      <rect x="42" y="38" width="62" height="16" rx="2" fill="var(--accent)" opacity=".55"/>
-      <rect x="110" y="18" width="62" height="16" rx="2" fill="var(--accent-2)" opacity=".55"/>
-      <rect x="178" y="58" width="62" height="16" rx="2" fill="var(--accent)" opacity=".4"/>
-      <rect x="246" y="38" width="62" height="16" rx="2" fill="var(--accent-2)" opacity=".4"/>
-      <rect x="314" y="18" width="62" height="16" rx="2" fill="var(--accent)" opacity=".55"/>
-    </g>
-    <text x="42" y="90" font-family="monospace" font-size="8" fill="var(--text-dim)">CP-SAT · 0 conflicts</text>
-  </svg>`,
 
-  f1: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M 70,26 C 120,8 180,14 220,24 C 262,34 300,14 338,28 C 368,40 352,60 312,62 C 272,64 252,48 202,52 C 152,56 132,70 92,62 C 52,54 32,40 70,26 Z"
-      fill="none" stroke="var(--accent)" stroke-width="2" opacity=".85"/>
-    <circle cx="220" cy="24" r="5" fill="var(--accent-2)"/>
-    <polyline points="40,88 70,84 90,76 110,86 140,82 160,72 190,84 220,80 250,70 280,84 310,78 340,74 370,82"
-      fill="none" stroke="var(--accent-2)" stroke-width="1.5" opacity=".7"/>
-  </svg>`,
 
   swarm: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <ellipse cx="200" cy="48" rx="150" ry="38" fill="none" stroke="var(--border)"/>
@@ -497,30 +446,6 @@ const ART = {
     <text x="316" y="38" font-family="monospace" font-size="8" fill="var(--accent)">1 LD</text>
   </svg>`,
 
-  movie: `<svg viewBox="0 0 400 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="16" y="22" width="44" height="60" rx="4" fill="var(--accent-soft)" stroke="var(--accent)"/>
-    <polygon points="32,42 32,64 51,53" fill="var(--accent)"/>
-    <text x="38" y="16" font-family="monospace" font-size="7" fill="var(--text-dim)" text-anchor="middle">film</text>
-    <text x="72" y="57" font-size="12" fill="var(--text-dim)">→</text>
-    <g font-family="monospace">
-      <rect x="90" y="34" width="58" height="22" rx="3" fill="var(--accent-soft)" stroke="var(--accent)"/>
-      <text x="119" y="49" font-size="10" fill="var(--accent)" text-anchor="middle">TF-IDF</text>
-      <text x="119" y="73" font-size="7" fill="var(--text-dim)" text-anchor="middle">plot + genre</text>
-    </g>
-    <text x="156" y="57" font-size="12" fill="var(--text-dim)">→</text>
-    <g font-family="monospace">
-      <rect x="174" y="34" width="56" height="22" rx="3" fill="rgba(74,107,99,0.1)" stroke="var(--accent-2)"/>
-      <text x="202" y="49" font-size="10" fill="var(--accent-2)" text-anchor="middle">cosine</text>
-    </g>
-    <text x="238" y="57" font-size="12" fill="var(--text-dim)">→</text>
-    <g>
-      <rect x="256" y="26" width="110" height="9" rx="2" fill="var(--accent)" opacity=".9"/>
-      <rect x="256" y="40" width="92" height="9" rx="2" fill="var(--accent)" opacity=".7"/>
-      <rect x="256" y="54" width="74" height="9" rx="2" fill="var(--accent)" opacity=".5"/>
-      <rect x="256" y="68" width="58" height="9" rx="2" fill="var(--accent-2)" opacity=".45"/>
-    </g>
-    <text x="366" y="90" font-family="monospace" font-size="7" fill="var(--text-dim)" text-anchor="end">★ top-12 similar</text>
-  </svg>`
 };
 
 const FEATURED = [
@@ -539,6 +464,20 @@ const FEATURED = [
     tr: "Görkem Varna ile birlikte sıfırdan geliştirip yayına aldığımız tur, aktivite ve araç kiralama platformu. Framework'süz vanilla JS: dört dilli arayüz, çok turlu sepet, kupon ve fiyat kuralı motoru, ödeme soyutlaması, QR kodlu PDF e-bilet, rol ve denetim kaydı olan yönetim paneli, CRM ve canlı EUR/TRY kuru. Supabase ve Cloudflare Workers üzerinde çalışıyor; PWA olarak çevrimdışı da açılıyor."
   },
   {
+    repo: "riscv-emu", art: ART.lanes, cat: "systems", lang: "C", langColor: "#555555",
+    wide: true, live: true,
+    tags: ["RISC-V", "Emulator", "Kernel", "WebAssembly"],
+    demo: "https://kncn23.github.io/riscv-emu/",
+    spec: {
+      en: [["CPU", "RV32IMA, machine mode"], ["riscv-tests", "75 of 77, 2 not applicable"], ["Kernel", "preemptive, 10 ms tick"],
+           ["Fuzzed", "30,000 programs per CI run"], ["In the browser", "11 KB WebAssembly"]],
+      tr: [["İşlemci", "RV32IMA, makine modu"], ["riscv-tests", "77'de 75, 2'si kapsam dışı"], ["Çekirdek", "preemptif, 10 ms aralık"],
+           ["Fuzz testi", "CI başına 30.000 program"], ["Tarayıcıda", "11 KB WebAssembly"]]
+    },
+    en: "A RISC-V computer written from scratch, and the small operating system that boots on it. The kernel shares the CPU between tasks with a timer interrupt and survives the ones that crash. The live demo runs the same C code in your browser: start tasks, crash one, watch who has the CPU, and step through single instructions.",
+    tr: "Sıfırdan yazılmış bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi. Çekirdek, işlemciyi zamanlayıcı kesmesiyle görevler arasında paylaştırır ve çöken görevlerden etkilenmeden çalışmayı sürdürür. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: görev başlat, birini çökert, işlemcinin kimde olduğunu izle ve komutları tek tek ilerlet."
+  },
+  {
     repo: "mini-db", art: ART.btree, cat: "systems", lang: "C", langColor: "#555555",
     wide: true,
     tags: ["B+tree", "Write-ahead log", "SQL", "WebAssembly"],
@@ -551,20 +490,6 @@ const FEATURED = [
     },
     en: "A SQL database written from scratch: a disk-backed B+tree, transactions, and a write-ahead log that recovers after a crash. Every change is tested against SQLite and on a simulated disk that loses power at random moments. The live demo runs the same C code in your browser: insert rows, watch the tree split and merge, then cut the power.",
     tr: "Sıfırdan yazılmış bir SQL veritabanı: disk üzerinde B+tree, transaction'lar ve çökmeden sonra veriyi kurtaran bir ön yazma günlüğü (WAL). Her değişiklik SQLite ile karşılaştırılarak ve rastgele anlarda elektriği kesilen sahte bir diskte test ediliyor. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: satır ekle, ağacın bölünüp birleşmesini izle, sonra elektriği kes."
-  },
-  {
-    repo: "riscv-emu", art: ART.lanes, cat: "systems", lang: "C", langColor: "#555555",
-    wide: true,
-    tags: ["RISC-V", "Emulator", "Kernel", "WebAssembly"],
-    demo: "https://kncn23.github.io/riscv-emu/",
-    spec: {
-      en: [["CPU", "RV32IMA, machine mode"], ["riscv-tests", "75 of 77, 2 not applicable"], ["Kernel", "preemptive, 10 ms tick"],
-           ["Fuzzed", "30,000 programs per CI run"], ["In the browser", "11 KB WebAssembly"]],
-      tr: [["İşlemci", "RV32IMA, makine modu"], ["riscv-tests", "77'de 75, 2'si kapsam dışı"], ["Çekirdek", "preemptif, 10 ms aralık"],
-           ["Fuzz testi", "CI başına 30.000 program"], ["Tarayıcıda", "11 KB WebAssembly"]]
-    },
-    en: "A RISC-V computer written from scratch, and the small operating system that boots on it. The kernel shares the CPU between tasks with a timer interrupt and survives the ones that crash. The live demo runs the same C code in your browser: start tasks, crash one, watch who has the CPU, and step through single instructions.",
-    tr: "Sıfırdan yazılmış bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi. Çekirdek, işlemciyi zamanlayıcı kesmesiyle görevler arasında paylaştırır ve çöken görevlerden etkilenmeden çalışmayı sürdürür. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: görev başlat, birini çökert, işlemcinin kimde olduğunu izle ve komutları tek tek ilerlet."
   },
   {
     repo: "f1-race-simulator", art: ART.whatif, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
@@ -581,24 +506,10 @@ const FEATURED = [
     tr: "İki tur erken pite girselerdi ne olurdu? Gerçek 2024 Bahreyn Grand Prix'sini bir sürücünün pitlerini değiştirerek yeniden oynatır; kazanacağı ya da kaybedeceği süreyi ve sırayı trafiği de hesaba katarak tahmin eder. Lastik aşınması ve yakıt etkisi 2023 yarışından hesaplandı. Canlı demoda pit stopu sürükleyip ihtimallerin değişmesini izleyebilirsin."
   },
   {
-    repo: "neo-swarm", icon: "☄️", art: ART.swarm, cat: "web", lang: "JavaScript", langColor: "#f1e05a",
-    tags: ["NASA/JPL", "Kepler", "Canvas 2D", "41k stars"],
-    demo: "https://kncn23.github.io/neo-swarm/",
-    en: "The near-Earth asteroid swarm, live — 6,800+ real orbits from NASA/JPL's Small-Body Database, a close-approach watch mode, JPL Sentry risk data, a discovery timeline and the real night sky: 41k stars, 88 constellations.",
-    tr: "Yakın-Dünya asteroit sürüsü, canlı — NASA/JPL Küçük Cisimler Veritabanı'ndan 6.800+ gerçek yörünge, yakın geçiş izleme modu, JPL Sentry risk verisi, keşif zaman çizelgesi ve gerçek gökyüzü: 41 bin yıldız, 88 takımyıldız."
-  },
-  {
-    repo: "micro-cnn", icon: "🧠", art: ART.microcnn, cat: "ai", lang: "C", langColor: "#555555",
-    tags: ["INT8", "Quantization", "Cortex-M"],
-    en: "From-scratch INT8 CNN inference engine — a NumPy CNN trained on MNIST, TFLite-style quantization, and a ~250-line pure-C runtime that reproduces the reference bit-for-bit. 5.2 KB model, integer-only, no malloc.",
-    tr: "Sıfırdan INT8 CNN çıkarım motoru — MNIST üzerinde eğitilmiş NumPy CNN, TFLite tarzı nicemleme ve referansı birebir (bit-exact) yeniden üreten ~250 satırlık saf-C çalışma zamanı. 5.2 KB model, yalnızca tamsayı, malloc yok."
-  },
-  {
-    repo: "movie-recommendation", icon: "🎬", art: ART.movie, cat: "ai", lang: "Python", langColor: "#3572A5",
-    tags: ["TF-IDF", "Cosine", "9.5k films", "EN/TR"],
-    demo: "https://kncn23.github.io/movie-recommendation/",
-    en: "Content-based movie recommender over 9,500+ films, live — TF-IDF over each plot plus a genre signal, with cosine similarity precomputed offline and served as a fully static site. Instant search, posters, genre browsing and an EN/TR UI, with no backend.",
-    tr: "9.500+ film üzerinde içerik tabanlı film öneri sistemi, canlı — her konu için TF-IDF artı bir tür sinyali; kosinüs benzerliği çevrimdışı hesaplanıp tamamen statik site olarak sunulur. Anında arama, posterler, türe göre keşif ve EN/TR arayüz; sunucu yok."
+    repo: "micro-llm", art: ART.llm, cat: "ai", lang: "C", langColor: "#555555",
+    tags: ["Transformer", "INT8", "NumPy", "C99"],
+    en: "A small language model trained from scratch in NumPy and run by a C99 runtime with no dependencies. It writes short children's stories. The C output matches an independent NumPy version bit for bit, and INT8 makes the 935k-parameter model 3.7x smaller and 3.4x faster.",
+    tr: "NumPy ile sıfırdan eğitilen ve bağımlılıksız bir C99 programıyla çalışan küçük bir dil modeli. Kısa çocuk hikâyeleri yazıyor. C çıktısı, ayrı yazılmış NumPy sürümüyle bit bit aynı; INT8, 935 bin parametreli modeli 3,7 kat küçültüp 3,4 kat hızlandırıyor."
   },
   {
     repo: "mini-tcp-stack", icon: "🌐", art: ART.tcp, cat: "systems", lang: "C", langColor: "#555555",
@@ -607,39 +518,64 @@ const FEATURED = [
     tr: "C ile sıfırdan yazılmış küçük ve okunabilir bir TCP/IP yığını — Ethernet, ARP, IPv4, ICMP ve tam bir TCP durum makinesi; birim testleri ve Linux TAP demosu ile."
   },
   {
-    repo: "mini-rtos", icon: "⚙️", art: ART.rtos, cat: "systems", lang: "C", langColor: "#555555",
+    repo: "neo-swarm", icon: "☄️", art: ART.swarm, cat: "web", lang: "JavaScript", langColor: "#f1e05a",
+    tags: ["NASA/JPL", "Kepler", "Canvas 2D", "41k stars"],
+    demo: "https://kncn23.github.io/neo-swarm/",
+    en: "The near-Earth asteroid swarm, live — 6,800+ real orbits from NASA/JPL's Small-Body Database, a close-approach watch mode, JPL Sentry risk data, a discovery timeline and the real night sky: 41k stars, 88 constellations.",
+    tr: "Yakın-Dünya asteroit sürüsü, canlı — NASA/JPL Küçük Cisimler Veritabanı'ndan 6.800+ gerçek yörünge, yakın geçiş izleme modu, JPL Sentry risk verisi, keşif zaman çizelgesi ve gerçek gökyüzü: 41 bin yıldız, 88 takımyıldız."
+  }
+];
+
+const PROJECTS = [
+  {
+    repo: "micro-cnn", cat: "ai", lang: "C", langColor: "#555555",
+    tags: ["INT8", "Quantization", "Cortex-M"],
+    en: "From-scratch INT8 CNN inference engine — a NumPy CNN trained on MNIST, TFLite-style quantization, and a ~250-line pure-C runtime that reproduces the reference bit-for-bit. 5.2 KB model, integer-only, no malloc.",
+    tr: "Sıfırdan INT8 CNN çıkarım motoru — MNIST üzerinde eğitilmiş NumPy CNN, TFLite tarzı nicemleme ve referansı birebir (bit-exact) yeniden üreten ~250 satırlık saf-C çalışma zamanı. 5,2 KB model, yalnızca tamsayı, malloc yok."
+  },
+  {
+    repo: "mini-rtos", cat: "systems", lang: "C", langColor: "#555555",
     tags: ["AArch64", "Scheduler", "QEMU"],
     en: "Cooperative + preemptive RTOS for AArch64 — round-robin and priority scheduling, context switching and semaphores, running on QEMU virt.",
     tr: "AArch64 için kooperatif + preemptif RTOS — round-robin ve öncelikli zamanlama, bağlam değiştirme ve semaforlar; QEMU virt üzerinde çalışıyor."
   },
   {
-    repo: "tinyml-keyword-spotting", icon: "🎙️", art: ART.kws, cat: "ai", lang: "C", langColor: "#555555",
+    repo: "rtos-net", cat: "systems", lang: "C", langColor: "#555555",
+    en: "mini-rtos and mini-tcp-stack joined into one image with a new virtio-net driver. Ping works end to end on QEMU; the TCP echo server is still being debugged.",
+    tr: "mini-rtos ile mini-tcp-stack'i yeni bir virtio-net sürücüsüyle tek imajda birleştirir. QEMU'da ping uçtan uca çalışıyor; TCP echo sunucusunda hata ayıklama sürüyor."
+  },
+  {
+    repo: "tinyml-keyword-spotting", cat: "ai", lang: "C", langColor: "#555555",
     tags: ["TinyML", "INT8", "DSP"],
     en: "End-to-end TinyML keyword spotting — log-mel features, a NumPy MLP, INT8 quantization and a pure-C inference engine that matches the Python model exactly.",
     tr: "Uçtan uca TinyML anahtar kelime tanıma — log-mel öznitelikler, NumPy ile MLP, INT8 nicemleme ve Python modeliyle birebir aynı sonucu veren saf C çıkarım motoru."
   },
   {
-    repo: "aes-sca-sim", icon: "🔐", art: ART.sca, cat: "security", lang: "C", langColor: "#555555",
-    tags: ["AES-128", "CPA", "Side-channel"],
-    en: "AES-128 side-channel attack simulator — generates synthetic power traces and recovers the key with Correlation Power Analysis.",
-    tr: "AES-128 yan kanal saldırı simülatörü — sentetik güç izleri üretir ve Korelasyon Güç Analizi (CPA) ile anahtarı geri kazanır."
+    repo: "movie-recommendation", cat: "ai", lang: "Python", langColor: "#3572A5",
+    tags: ["TF-IDF", "Cosine", "9.5k films", "EN/TR"],
+    demo: "https://kncn23.github.io/movie-recommendation/",
+    en: "Content-based movie recommender over 9,500+ films, live — TF-IDF over each plot plus a genre signal, with cosine similarity precomputed offline and served as a fully static site. Instant search, posters, genre browsing and an EN/TR UI, with no backend.",
+    tr: "9.500+ film üzerinde içerik tabanlı film öneri sistemi, canlı — her konu için TF-IDF artı bir tür sinyali; kosinüs benzerliği çevrimdışı hesaplanıp tamamen statik site olarak sunulur. Anında arama, posterler, türe göre keşif ve EN/TR arayüz; sunucu yok."
   },
   {
-    repo: "OptiSchedule", private: true, icon: "📅", art: ART.sched, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
+    repo: "OptiSchedule", private: true, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
     tags: ["CP-SAT", "OR-Tools", "PostgreSQL"],
     en: "Constraint-programming based university course scheduler using Google OR-Tools CP-SAT, with PostgreSQL persistence and Excel export.",
     tr: "Google OR-Tools CP-SAT kullanan, kısıt programlama tabanlı üniversite ders programı oluşturucu; PostgreSQL ve Excel dışa aktarımı ile."
   },
   {
-    repo: "f1-telemetry-dashboard", icon: "🏎️", art: ART.f1, cat: "web", lang: "JavaScript", langColor: "#f1e05a",
+    repo: "f1-telemetry-dashboard", cat: "web", lang: "JavaScript", langColor: "#f1e05a",
     tags: ["FastAPI", "FastF1", "Vite"],
     demo: "https://f1-telemetry-dashboard-sepia.vercel.app",
     en: "F1 telemetry visualization dashboard built with FastAPI, FastF1 and Vite — track maps, driver telemetry and race standings.",
     tr: "FastAPI, FastF1 ve Vite ile geliştirilen F1 telemetri görselleştirme paneli — pist haritaları, sürücü telemetrisi ve yarış sıralamaları."
-  }
-];
-
-const PROJECTS = [
+  },
+  {
+    repo: "aes-sca-sim", cat: "security", lang: "C", langColor: "#555555",
+    tags: ["AES-128", "CPA", "Side-channel"],
+    en: "AES-128 side-channel attack simulator — generates synthetic power traces and recovers the key with Correlation Power Analysis.",
+    tr: "AES-128 yan kanal saldırı simülatörü — sentetik güç izleri üretir ve Korelasyon Güç Analizi (CPA) ile anahtarı geri kazanır."
+  },
   {
     repo: "mini-arm-os", cat: "systems", lang: "C", langColor: "#555555",
     en: "Minimal bare-metal AArch64 OS for QEMU virt — boot assembly, PL011 UART driver, system timer, bump allocator and an interactive shell.",
@@ -723,9 +659,17 @@ const FILTERS = ["all", "systems", "ai", "security", "opt", "web", "game"];
 let currentLang = localStorage.getItem("lang")
   || (navigator.language && navigator.language.toLowerCase().startsWith("tr") ? "tr" : "en");
 let currentFilter = "all";
+const FIRST_PROJECTS = 8;
+let showAllProjects = false;
 
 function t(key) {
   return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+}
+
+// 5.2 in English, 5,2 in Turkish
+function countText(el, value) {
+  const text = Number(value).toFixed(parseInt(el.dataset.dec || "0", 10));
+  return currentLang === "tr" ? text.replace(".", ",") : text;
 }
 
 /* ===================== Rendering ===================== */
@@ -743,6 +687,7 @@ function renderFeatured() {
         <div class="f-links">
           ${p.private ? `<span class="f-private">${t("proj.private")}</span>` : ""}
           ${p.site ? `<a href="${p.site}" target="_blank" rel="noopener">${p.site.replace(/^https?:\/\//, "")} ↗</a>` : ""}
+          ${p.live ? `<button class="f-run" type="button" data-live="${p.repo}">${t("live.run")}</button>` : ""}
           ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener">${t("proj.demo")} ↗</a>` : ""}
           ${p.private ? "" : `<a href="${GH}${p.repo}" target="_blank" rel="noopener">${t("proj.code")} ↗</a>`}
         </div>
@@ -781,15 +726,21 @@ function renderFilters() {
 
 function renderProjects() {
   const grid = document.getElementById("project-grid");
-  const list = PROJECTS.filter(p => currentFilter === "all" || p.cat === currentFilter);
+  const matching = PROJECTS.filter(p => currentFilter === "all" || p.cat === currentFilter);
+  const list = showAllProjects ? matching : matching.slice(0, FIRST_PROJECTS);
+  const toggle = document.getElementById("proj-toggle");
+  toggle.hidden = matching.length <= FIRST_PROJECTS;
+  toggle.textContent = showAllProjects ? t("proj.showless") : t("proj.showall").replace("{n}", matching.length);
   grid.innerHTML = list.map((p, i) => `
-    <article class="p-card" style="--i:${i}">
+    <article id="prj-${p.repo}" class="p-card" style="--i:${i}">
       <span class="p-no">${String(i + 1).padStart(2, "0")}</span>
-      <h4><a href="${GH}${p.repo}" target="_blank" rel="noopener">${p.repo}</a></h4>
+      <h4>${p.private ? p.repo : `<a href="${GH}${p.repo}" target="_blank" rel="noopener">${p.repo}</a>`}</h4>
       <p class="p-desc">${p[currentLang] || p.en}</p>
       <div class="f-meta">
         <span><span class="dot" style="background:${p.langColor}"></span>${p.lang}</span>
         <span class="p-stars" data-repo="${p.repo}"></span>
+        ${p.private ? `<span class="f-private">${t("proj.private")}</span>` : ""}
+        ${p.demo ? `<a class="p-demo" href="${p.demo}" target="_blank" rel="noopener">${t("proj.demo")} ↗</a>` : ""}
       </div>
     </article>
   `).join("");
@@ -816,9 +767,11 @@ function setLang(lang) {
 
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute("content", t("meta.desc"));
-  if (ghRepos) renderGhPanel();
+  if (ghRepos) { renderGhPanel(); renderNow(); }
+  document.querySelectorAll(".count[data-to]").forEach(el => { el.textContent = countText(el, el.dataset.to); });
 
   renderFeatured();
+  mountLive();
   renderFilters();
   renderProjects();
 
@@ -827,6 +780,35 @@ function setLang(lang) {
     onScrollFX();
   }
 }
+
+document.getElementById("proj-toggle").addEventListener("click", () => {
+  showAllProjects = !showAllProjects;
+  renderProjects();
+  if (!showAllProjects) document.getElementById("filter-bar").scrollIntoView({ block: "center" });
+});
+
+/* ===================== Live demo inside a card ===================== */
+// The machine (assets/live.js, then riscv-emu's own files) is fetched on the
+// first click only. It outlives the card, which a language switch re-renders.
+let live = null;
+
+function mountLive() {
+  if (live) live.mount(document.getElementById("prj-riscv-emu"), t);
+}
+
+document.getElementById("featured-grid").addEventListener("click", async e => {
+  const button = e.target.closest("[data-live]");
+  if (!button) return;
+  if (live) { live.stop(); live = null; renderFeatured(); return; }
+  button.disabled = true;
+  button.textContent = t("live.loading");
+  try {
+    live = await (await import("./live.js?v=20261231c")).start();
+    mountLive();
+  } catch {
+    button.textContent = t("live.fail");
+  }
+});
 
 /* ===================== GitHub stats (live, best-effort) ===================== */
 let starMap = null;
@@ -866,6 +848,24 @@ function renderGhPanel() {
   document.getElementById("gh-panel").hidden = false;
 }
 
+// The project with the newest push, leaving out the profile and this site
+function renderNow() {
+  const repo = ghRepos.filter(r => !r.fork && !["kncn23", "kncn23.github.io"].includes(r.name.toLowerCase()))
+    .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))[0];
+  if (!repo) return;
+  const hours = (new Date(repo.pushed_at) - Date.now()) / 36e5;
+  const ago = new Intl.RelativeTimeFormat(currentLang, { numeric: "auto" });
+  const when = hours > -24 ? ago.format(Math.round(hours), "hour") : ago.format(Math.round(hours / 24), "day");
+  const link = document.createElement("a");
+  link.href = repo.html_url;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = repo.name;
+  const el = document.getElementById("hero-now");
+  el.replaceChildren(t("now.label") + " ", link, ` · ${when}`);
+  el.hidden = false;
+}
+
 function applyStars() {
   if (!starMap) return;
   document.querySelectorAll(".p-stars").forEach(el => {
@@ -887,6 +887,7 @@ function fetchStars() {
       });
       applyStars();
       renderGhPanel();
+      renderNow();
     })
     .catch(() => { /* rate-limited or offline — static content still works */ });
 }

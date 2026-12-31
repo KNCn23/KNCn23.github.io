@@ -26,6 +26,8 @@ Embedded systems · Edge AI · Systems programming · Optimization
 - 🗂️ **Filterable project grid** — Embedded & Systems · AI & ML · Security & Crypto · Optimization · Web & Backend · Games
 - 🧵 **Scroll spine & rail** — animated SVG path that follows your reading progress through the page
 - 🎞️ **Motion layer** — a handwritten "hello" intro that lifts away like a curtain, light ribbons that follow the reader, a statement that lights up word by word, crossed tapes above the contact panel, a live Ankara clock, Lenis smooth scrolling and GSAP choreography (see [Motion](#-motion)); project diagrams run while on screen (a TCP handshake, an RTOS scheduler, the INT8 pipeline). All of it switches off under `prefers-reduced-motion`, and the page renders complete without it
+- 🖥️ **A computer in a project card** — the riscv-emu card boots the real emulator and kernel in the page (`assets/live.js`), fetched only when you ask for it
+- 🔗 **Weekly link check** — `tools/check_links.py` runs on GitHub Actions and fails when a link on the site breaks
 - 🔍 **SEO-ready** — sitemap, robots.txt, Open Graph card, semantic markup
 
 ## 🎨 Design language
