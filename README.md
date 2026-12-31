@@ -7,10 +7,10 @@
 **Personal portfolio of [Ata Kaan Can Olcay](https://github.com/KNCn23)** — Computer Engineering @ Başkent University
 Embedded systems · Edge AI · Systems programming · Optimization
 
-[![Live](https://img.shields.io/badge/live-kncn23.github.io-c8f135?style=flat-square&labelColor=0a0c09)](https://kncn23.github.io)
-[![Deploy](https://img.shields.io/github/deployments/KNCn23/KNCn23.github.io/github-pages?style=flat-square&label=pages&labelColor=0a0c09&color=c8f135)](https://github.com/KNCn23/KNCn23.github.io/deployments)
-[![Stack](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-c8f135?style=flat-square&labelColor=0a0c09)](#-structure)
-[![Motion](https://img.shields.io/badge/motion-GSAP%20%C2%B7%20Lenis-c8f135?style=flat-square&labelColor=0a0c09)](#-motion)
+[![Live](https://img.shields.io/badge/live-kncn23.github.io-123524?style=flat-square&labelColor=0a0c09)](https://kncn23.github.io)
+[![Deploy](https://img.shields.io/github/deployments/KNCn23/KNCn23.github.io/github-pages?style=flat-square&label=pages&labelColor=0a0c09&color=123524)](https://github.com/KNCn23/KNCn23.github.io/deployments)
+[![Stack](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-123524?style=flat-square&labelColor=0a0c09)](#-structure)
+[![Motion](https://img.shields.io/badge/motion-GSAP%20%C2%B7%20Lenis-123524?style=flat-square&labelColor=0a0c09)](#-motion)
 
 **[Visit the site →](https://kncn23.github.io)**
 
@@ -21,7 +21,7 @@ Embedded systems · Edge AI · Systems programming · Optimization
 ## ✨ Highlights
 
 - 🌐 **Bilingual (EN / TR)** — language switcher with browser-language auto-detection, choice persisted in `localStorage`
-- 🎨 **Hand-crafted cinematic dark design** — light ribbons drawn on a canvas behind the hero, glass panels and one acid-lime signal colour; pure HTML/CSS/JS, no frameworks, no build step
+- 🎨 **Hand-crafted cinematic dark design** — light ribbons drawn on a canvas behind the hero, glass panels and one signal colour, Phthalo Green; pure HTML/CSS/JS, no frameworks, no build step
 - ⭐ **Live GitHub data** — star counts and repo stats fetched from the GitHub API at runtime; degrades gracefully when offline or rate-limited
 - 🗂️ **Filterable project grid** — Embedded & Systems · AI & ML · Security & Crypto · Optimization · Web & Backend · Games
 - 🧵 **Scroll spine & rail** — animated SVG path that follows your reading progress through the page
@@ -34,8 +34,9 @@ The whole site runs on a small set of CSS custom properties.
 
 A green-tinted near-black ground, luminous ribbons behind the hero (Canvas 2D,
 additive blending, paused off-screen), glass panels with hairline borders, and a
-single acid-lime signal colour for anything live, selected or clickable.
-Headlines set in a geometric sans carry one accent phrase in lime.
+single signal colour, Phthalo Green, for anything live, selected or clickable.
+The pigment fills buttons and glows; a lighter tone of it carries text and
+hairlines, including the one accent phrase in each headline.
 
 | | Token | Hex | Role |
 |---|---|---|---|
@@ -44,8 +45,9 @@ Headlines set in a geometric sans carry one accent phrase in lime.
 | ![#e9ecdf](https://placehold.co/14x14/e9ecdf/e9ecdf.png) | `--text` | `#e9ecdf` | Headings & primary text |
 | ![#b3b9a7](https://placehold.co/14x14/b3b9a7/b3b9a7.png) | `--body` | `#b3b9a7` | Body text |
 | ![#7c8474](https://placehold.co/14x14/7c8474/7c8474.png) | `--muted` | `#7c8474` | Labels & secondary text |
-| ![#c8f135](https://placehold.co/14x14/c8f135/c8f135.png) | `--lime` | `#c8f135` | Signal colour |
-| ![#8fe0b2](https://placehold.co/14x14/8fe0b2/8fe0b2.png) | `--mint` | `#8fe0b2` | Secondary accent |
+| ![#123524](https://placehold.co/14x14/123524/123524.png) | `--phthalo` | `#123524` | Phthalo Green: buttons, selected items, glows |
+| ![#5fbf90](https://placehold.co/14x14/5fbf90/5fbf90.png) | `--signal` | `#5fbf90` | Its lighter tone: accent text, dots, hairlines |
+| ![#a9dcc3](https://placehold.co/14x14/a9dcc3/a9dcc3.png) | `--mint` | `#a9dcc3` | Secondary accent |
 
 Glass surfaces and hairlines are white at low alpha (`--glass` 3.5 %, `--line` 8 %, `--line-2` 14 %).
 
