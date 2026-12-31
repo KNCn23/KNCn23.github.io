@@ -202,8 +202,8 @@
 
       const R = Math.max(w, h) * (0.36 + 0.22 * b);
       const g = ctx.createRadialGradient(w * kx, h * ky, 0, w * kx, h * ky, R);
-      g.addColorStop(0, "rgba(200,241,53,0.16)");
-      g.addColorStop(0.35, "rgba(160,220,60,0.05)");
+      g.addColorStop(0, "rgba(18,53,36,0.95)");
+      g.addColorStop(0.35, "rgba(18,53,36,0.4)");
       g.addColorStop(1, "rgba(0,0,0,0)");
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
@@ -224,9 +224,9 @@
         const core = 1 - Math.abs(side) * 2; // 1 at the middle of the bundle
         const a = (0.08 + core * 0.32) * (1 - 0.8 * b);
         // out of focus, part of the bundle drifts toward teal, as in the reference
-        const r = 150 + st.tone * 80 - 70 * b * st.tone;
-        const gr = 220 + st.tone * 30;
-        const bl = 40 + st.tone * 70 + 90 * b * st.tone;
+        const r = 24 + st.tone * 44 - 30 * b * st.tone;
+        const gr = 96 + st.tone * 84;
+        const bl = 66 + st.tone * 62 + 24 * b * st.tone;
         ctx.strokeStyle = `rgba(${r | 0},${gr | 0},${bl | 0},${a.toFixed(3)})`;
         ctx.lineWidth = st.width * (1 + 18 * b);
         ctx.lineCap = "round";
