@@ -5,7 +5,7 @@
 # kncn23.github.io
 
 **Personal portfolio of [Ata Kaan Can Olcay](https://github.com/KNCn23)** — Computer Engineering @ Başkent University
-Embedded systems · Edge AI · Systems programming · Optimization
+Systems architecture · Embedded software · Freelance web development
 
 [![Live](https://img.shields.io/badge/live-kncn23.github.io-123524?style=flat-square&labelColor=0a0c09)](https://kncn23.github.io)
 [![Deploy](https://img.shields.io/github/deployments/KNCn23/KNCn23.github.io/github-pages?style=flat-square&label=pages&labelColor=0a0c09&color=123524)](https://github.com/KNCn23/KNCn23.github.io/deployments)
@@ -26,6 +26,8 @@ Embedded systems · Edge AI · Systems programming · Optimization
 - 🗂️ **Filterable project grid** — Embedded & Systems · AI & ML · Security & Crypto · Optimization · Web & Backend · Games
 - 🧵 **Scroll spine & rail** — animated SVG path that follows your reading progress through the page
 - 🎞️ **Motion layer** — a handwritten "hello" intro that lifts away like a curtain, light ribbons that follow the reader, a statement that lights up word by word, crossed tapes above the contact panel, a live Ankara clock, Lenis smooth scrolling and GSAP choreography (see [Motion](#-motion)); project diagrams run while on screen (a TCP handshake, an RTOS scheduler, the INT8 pipeline). All of it switches off under `prefers-reduced-motion`, and the page renders complete without it
+- 🖥️ **A computer in a project card** — the riscv-emu card boots the real emulator and kernel in the page (`assets/live.js`), fetched only when you ask for it
+- 🔗 **Weekly link check** — `tools/check_links.py` runs on GitHub Actions and fails when a link on the site breaks
 - 🔍 **SEO-ready** — sitemap, robots.txt, Open Graph card, semantic markup
 
 ## 🎨 Design language
