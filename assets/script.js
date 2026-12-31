@@ -376,6 +376,23 @@ const ART = {
     <text x="722" y="70" font-size="9" fill="var(--accent)">0 rows lost</text>
   </svg>`,
 
+  lanes: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
+    <path d="M18 3H600M18 26H600M18 49H600M18 72H600M18 95H600M18 118H600" stroke="var(--border)"/>
+    <text x="18" y="18" font-size="10" fill="var(--ink)">idle</text>
+    <text x="18" y="41" font-size="10" fill="var(--ink)">shell</text>
+    <text x="18" y="64" font-size="10" fill="var(--ink)">spin</text>
+    <text x="18" y="87" font-size="10" fill="var(--ink)">spin</text>
+    <text x="18" y="110" font-size="10" fill="var(--accent)">crash</text>
+    <path d="M78 23v-16h6v16zM87 23v-16h6v16zM96 23v-16h6v16zM105 23v-16h6v16zM114 23v-16h6v16zM123 23v-16h6v16zM132 23v-16h6v16zM141 23v-16h6v16zM150 23v-16h6v16z" fill="var(--border)"/>
+    <path d="M78 46v-2h6v2zM87 46v-2h6v2zM96 46v-2h6v2zM105 46v-2h6v2zM114 46v-2h6v2zM123 46v-2h6v2zM132 46v-2h6v2zM141 46v-2h6v2zM150 46v-2h6v2zM159 46v-2h6v2zM168 46v-2h6v2zM177 46v-2h6v2zM186 46v-2h6v2zM195 46v-2h6v2zM204 46v-2h6v2zM213 46v-2h6v2zM222 46v-2h6v2zM231 46v-2h6v2zM240 46v-2h6v2zM249 46v-2h6v2zM258 46v-2h6v2zM276 46v-2h6v2zM294 46v-2h6v2zM312 46v-2h6v2zM330 46v-2h6v2zM348 46v-2h6v2zM366 46v-2h6v2zM384 46v-2h6v2zM402 46v-2h6v2zM420 46v-2h6v2zM438 46v-2h6v2zM456 46v-2h6v2zM474 46v-2h6v2zM492 46v-2h6v2zM510 46v-2h6v2zM528 46v-2h6v2zM546 46v-2h6v2zM564 46v-2h6v2zM582 46v-2h6v2z" fill="var(--text-dim)"/>
+    <path d="M159 69v-16h6v16zM168 69v-16h6v16zM177 69v-16h6v16zM186 69v-16h6v16zM195 69v-16h6v16zM204 69v-16h6v16zM213 69v-16h6v16zM222 69v-16h6v16zM231 69v-16h6v16zM240 69v-16h6v16zM249 69v-16h6v16zM258 69v-16h6v16zM276 69v-16h6v16zM294 69v-16h6v16zM312 69v-16h6v16zM330 69v-16h6v16zM348 69v-16h6v16zM366 69v-16h6v16zM384 69v-16h6v16zM402 69v-16h6v16zM420 69v-16h6v16zM438 69v-16h6v16zM456 69v-16h6v16zM474 69v-16h6v16zM492 69v-16h6v16zM510 69v-16h6v16zM528 69v-16h6v16zM546 69v-16h6v16zM564 69v-16h6v16zM582 69v-16h6v16z" fill="var(--ink)"/>
+    <path d="M267 92v-16h6v16zM285 92v-16h6v16zM303 92v-16h6v16zM321 92v-16h6v16zM339 92v-16h6v16zM357 92v-16h6v16zM375 92v-16h6v16zM393 92v-16h6v16zM411 92v-16h6v16zM429 92v-16h6v16zM447 92v-16h6v16zM465 92v-16h6v16zM483 92v-16h6v16zM501 92v-16h6v16zM519 92v-16h6v16zM537 92v-16h6v16zM555 92v-16h6v16zM573 92v-16h6v16zM591 92v-16h6v16z" fill="var(--text-dim)"/>
+    <g class="stage" style="--d:1s"><rect class="stage-box" x="447" y="99" width="6" height="16" fill="var(--accent)" stroke="var(--accent)"/></g>
+    <text x="626" y="44" font-size="9" fill="var(--text-dim)">1 column = 10 ms</text>
+    <text x="626" y="72" font-size="11" fill="var(--ink)">one task crashes,</text>
+    <text x="626" y="88" font-size="11" fill="var(--accent)">the others go on</text>
+  </svg>`,
+
   whatif: `<svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" font-family="monospace">
     <g>
       <rect x="18" y="6" width="130" height="6" fill="var(--paper-2)" stroke="var(--border)"/>
@@ -534,6 +551,20 @@ const FEATURED = [
     },
     en: "A SQL database written from scratch: a disk-backed B+tree, transactions, and a write-ahead log that recovers after a crash. Every change is tested against SQLite and on a simulated disk that loses power at random moments. The live demo runs the same C code in your browser: insert rows, watch the tree split and merge, then cut the power.",
     tr: "Sıfırdan yazılmış bir SQL veritabanı: disk üzerinde B+tree, transaction'lar ve çökmeden sonra veriyi kurtaran bir ön yazma günlüğü (WAL). Her değişiklik SQLite ile karşılaştırılarak ve rastgele anlarda elektriği kesilen sahte bir diskte test ediliyor. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: satır ekle, ağacın bölünüp birleşmesini izle, sonra elektriği kes."
+  },
+  {
+    repo: "riscv-emu", art: ART.lanes, cat: "systems", lang: "C", langColor: "#555555",
+    wide: true,
+    tags: ["RISC-V", "Emulator", "Kernel", "WebAssembly"],
+    demo: "https://kncn23.github.io/riscv-emu/",
+    spec: {
+      en: [["CPU", "RV32IMA, machine mode"], ["riscv-tests", "75 of 77, 2 not applicable"], ["Kernel", "preemptive, 10 ms tick"],
+           ["Fuzzed", "30,000 programs per CI run"], ["In the browser", "11 KB WebAssembly"]],
+      tr: [["İşlemci", "RV32IMA, makine modu"], ["riscv-tests", "77'de 75, 2'si kapsam dışı"], ["Çekirdek", "preemptif, 10 ms aralık"],
+           ["Fuzz testi", "CI başına 30.000 program"], ["Tarayıcıda", "11 KB WebAssembly"]]
+    },
+    en: "A RISC-V computer written from scratch, and the small operating system that boots on it. The kernel shares the CPU between tasks with a timer interrupt and survives the ones that crash. The live demo runs the same C code in your browser: start tasks, crash one, watch who has the CPU, and step through single instructions.",
+    tr: "Sıfırdan yazılmış bir RISC-V bilgisayarı ve üzerinde açılan küçük işletim sistemi. Çekirdek, işlemciyi zamanlayıcı kesmesiyle görevler arasında paylaştırır ve çöken görevlerden etkilenmeden çalışmayı sürdürür. Canlı demo aynı C kodunu tarayıcında çalıştırıyor: görev başlat, birini çökert, işlemcinin kimde olduğunu izle ve komutları tek tek ilerlet."
   },
   {
     repo: "f1-race-simulator", art: ART.whatif, cat: "opt", lang: "TypeScript", langColor: "#3178c6",
